@@ -1,8 +1,9 @@
-import { ChevronDown, NotebookPen } from "lucide-react"
+import { ChevronDown, Feather } from "lucide-react"
 import { useId } from "react"
 import portraits from "../data/portraits.json"
 import { type Work, type Group, type Lens, count } from "./collection"
 import { icons } from "./Controls"
+import { CopyPiece } from "./CopyPiece"
 
 export function Portrait({ name }: { name: string }) {
   const key = (portraits as Record<string, string>)[name]
@@ -20,15 +21,18 @@ export function Portrait({ name }: { name: string }) {
 
 function WorkCard({ work, lens, open }: { work: Work; lens: Lens; open: () => void }) {
   return (
-    <button className="card" data-category={work.category} onClick={open} aria-haspopup="dialog">
-      <span className="eyebrow">
-        {lens === "category" ? work.era : work.category}
-        {work.note && <NotebookPen aria-label="Personal note" size={15} />}
-      </span>
-      <span className="work-title">{work.title}</span>
-      {lens !== "composer" && <span className="byline">{work.composer}</span>}
-      <span className="catalogue">{work.catalogue || work.form || work.era}</span>
-    </button>
+    <div className="card-frame" data-category={work.category}>
+      <button className="card" onClick={open} aria-haspopup="dialog">
+        <span className="eyebrow">
+          {lens === "category" ? work.era : work.category}
+          {work.note && <Feather aria-label="Personal note" size={15} />}
+        </span>
+        <span className="work-title">{work.title}</span>
+        {lens !== "composer" && <span className="byline">{work.composer}</span>}
+        <span className="catalogue">{work.catalogue || work.form || work.era}</span>
+      </button>
+      <CopyPiece work={work} />
+    </div>
   )
 }
 

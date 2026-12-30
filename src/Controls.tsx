@@ -3,6 +3,7 @@ import {
   ChevronDown,
   ChevronsDownUp,
   ChevronsUpDown,
+  Dices,
   Flower2,
   Landmark,
   LayoutGrid,
@@ -64,6 +65,7 @@ type Props = {
   children: ReactNode
   works: Work[]
   matched: number
+  onRandom: () => void
   lens: Lens
   setLens: (key: Lens) => void
   filters: Filters
@@ -77,6 +79,7 @@ export default function Controls({
   children,
   works,
   matched,
+  onRandom,
   lens,
   setLens,
   filters,
@@ -94,10 +97,21 @@ export default function Controls({
       <div className="toolbar">
         <LensSelector lens={lens} change={setLens} />
         <div className="tools">
+          <button
+            className="random-piece"
+            title="Random piece"
+            aria-label="Random piece"
+            aria-haspopup="dialog"
+            disabled={matched === 0}
+            onClick={onRandom}
+          >
+            <Dices size={19} />
+            <span>Random piece</span>
+          </button>
           <label className="search">
             <Search />
             <input
-              placeholder="Search collection…"
+              placeholder="Search…"
               aria-label="Search collection"
               type="search"
               value={query}

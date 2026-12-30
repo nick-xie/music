@@ -1,5 +1,6 @@
 import { useEffect, useLayoutEffect, useRef } from "react"
-import { ArrowUpRight, ChevronLeft, ChevronRight, NotebookPen, X } from "lucide-react"
+import { ArrowUpRight, ChevronLeft, ChevronRight, Feather, X } from "lucide-react"
+import { CopyPiece } from "./CopyPiece"
 import { labels, type Work, type Lens } from "./collection"
 import { Portrait } from "./Gallery"
 
@@ -54,6 +55,7 @@ export default function Detail({ list, index, step, close, explore }: Props) {
           <button aria-label="Close details" onClick={close}>
             <X size={21} />
           </button>
+          <CopyPiece key={work.id} work={work} />
           <button disabled={!index} aria-label="Previous work" onClick={() => step(index - 1)}>
             <ChevronLeft />
           </button>
@@ -87,7 +89,7 @@ export default function Detail({ list, index, step, close, explore }: Props) {
             {work.note && (
               <section className="note">
                 <h3>
-                  <NotebookPen />
+                  <Feather />
                   Personal note
                 </h3>
                 <p>{work.note}</p>

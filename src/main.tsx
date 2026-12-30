@@ -50,6 +50,13 @@ function App() {
   const matched = filterWorks(works, filters, query, index)
   const groups = group(matched, lens, sort)
 
+  function openRandom() {
+    // Pick before grouping so a work with multiple character tags gets one chance.
+    const work = matched[Math.floor(Math.random() * matched.length)]
+    const section = groups.find((group) => group.works.includes(work))
+    if (section) setDetail({ group: section, index: section.works.indexOf(work) })
+  }
+
   function update(filters: Filters, query: string) {
     setFilters(filters)
     setQuery(query)
@@ -90,6 +97,7 @@ function App() {
         <Controls
           works={works}
           matched={matched.length}
+          onRandom={openRandom}
           lens={lens}
           setLens={changeLens}
           filters={filters}

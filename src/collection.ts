@@ -85,3 +85,9 @@ export function filterWorks(
 export function count(n: number, word = "work") {
   return n + " " + word + (n === 1 ? "" : "s")
 }
+
+export function listeningQuery(work: Work) {
+  return [work.composer, work.title, work.catalogue, ...(work.movements ?? [])]
+    .filter(Boolean)
+    .join(" ")
+}

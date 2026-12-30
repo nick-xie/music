@@ -132,3 +132,72 @@ test("Jump links track the lens and open collapsed groups without filtering", as
   await expect(groups.filter({ hasText: "Piano" })).toBeFocused()
   await expect(status).toHaveText(matches.length + " of " + works.length + " works")
 })
+
+test("Copy a search from the card and drawer without copying a personal note", async ({
+  page,
+  context,
+}) => {
+  await context.grantPermissions(["clipboard-read", "clipboard-write"])
+  await page.getByRole("searchbox").fill("Holberg")
+  const card = page.locator(".card-frame").first()
+  await expect(card.getByLabel("Personal note")).toBeVisible()
+  const copy = card.getByRole("button", { name: /Copy Holberg Suite/ })
+  await copy.click()
+  await expect(copy).toHaveText("Copied")
+  await expect(page.getByRole("dialog")).not.toBeVisible()
+  expect(await page.evaluate(() => navigator.clipboard.readText())).toBe(
+    "Edvard Grieg Holberg Suite Op. 40 I. Praeludium",
+  )
+  await page.getByRole("searchbox").fill("Tempo di valse")
+  await page.getByRole("button", { name: "Random piece" }).click()
+  const detailCopy = page.getByRole("dialog").getByRole("button", { name: /Copy Serenade/ })
+  await detailCopy.press("Enter")
+  await expect(detailCopy).toHaveText("Copied")
+  expect(await page.evaluate(() => navigator.clipboard.readText())).toBe(
+    "Antonin Dvorak Serenade for Strings in E Major Op. 22 II. Tempo di valse IV. Larghetto",
+  )
+})
+
+test("Blocked clipboard offers the search text for manual copy", async ({ page }) => {
+  await page.getByRole("searchbox").fill("BWV 1042")
+  await page.evaluate(() => Object.defineProperty(navigator, "clipboard", { value: undefined }))
+  const prompt = page.waitForEvent("dialog")
+  const click = page.locator(".copy-piece").first().click()
+  const fallback = await prompt
+  const value = fallback.defaultValue()
+  await fallback.dismiss()
+  await click
+  expect(value).toBe("Johann Sebastian Bach Violin Concerto in E Major BWV 1042")
+  await expect(page.getByRole("dialog")).not.toBeVisible()
+  await expect(page.getByText("Copied")).not.toBeVisible()
+})
+
+test("Random piece draws from unique filtered matches, even when groups are collapsed", async ({
+  page,
+}) => {
+  const random = page.getByRole("button", { name: "Random piece" })
+  const search = page.getByRole("searchbox")
+  await page.getByRole("button", { name: "Musical Character", exact: true }).click()
+  await page.getByRole("button", { name: "Filters", exact: true }).click()
+  await page.getByRole("combobox", { name: "Category", exact: true }).selectOption("Piano")
+  await search.fill("Keyboard Bach")
+  await expect(page.getByRole("status")).toHaveText("2 of " + works.length + " works")
+  await page.getByRole("button", { name: "Collapse all" }).click()
+  await expect(page.locator(".card")).toHaveCount(0)
+  for (const [fraction, catalogue] of [
+    [0.49, "BWV 1054"],
+    [0.51, "BWV 1056"],
+  ] as const) {
+    await page.evaluate((f) => {
+      Math.random = () => f
+    }, fraction)
+    await random.click()
+    await expect(page.getByRole("dialog")).toContainText(catalogue)
+    await page.keyboard.press("Escape")
+    await expect(random).toBeFocused()
+  }
+  await expect(search).toHaveValue("Keyboard Bach")
+  await expect(page.locator(".card")).toHaveCount(0)
+  await search.fill("Violin BWV 1042")
+  await expect(random).toBeDisabled()
+})

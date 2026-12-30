@@ -2,7 +2,7 @@ import { ChevronDown, Feather } from "lucide-react"
 import { useId, type ReactNode } from "react"
 import portraits from "../data/portraits.json"
 import { type Work, type Group, type Lens, count } from "./collection"
-import { CopyPiece } from "./CopyPiece"
+import { PieceActions } from "./PieceActions"
 
 export function Portrait({ name }: { name: string }) {
   const key = (portraits as Record<string, string>)[name]
@@ -41,7 +41,7 @@ function WorkRow({ work, lens, position, selected, open }: RowProps) {
         </span>
         {work.note && <Feather className="annotation" aria-label="Personal note" size={18} />}
       </button>
-      <CopyPiece work={work} />
+      <PieceActions work={work} />
     </li>
   )
 }

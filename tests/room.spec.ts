@@ -175,6 +175,40 @@ test("Copy a search from the row and drawer without copying a personal note", as
   )
 })
 
+test("YouTube opens a separate search for the current piece from the list and drawer", async ({
+  page,
+  context,
+}) => {
+  await context.route("https://www.youtube.com/**", (route) =>
+    route.fulfill({ contentType: "text/html", body: "Search results" }),
+  )
+  const row = page.locator(".work-row").first()
+  const link = row.getByRole("link", { name: /Search YouTube for Holberg Suite by Edvard Grieg/ })
+  const query = "Edvard Grieg Holberg Suite Op. 40 I. Praeludium"
+  const popup = page.waitForEvent("popup")
+  await link.click()
+  const results = await popup
+  const url = new URL(results.url())
+  expect(url.origin + url.pathname).toBe("https://www.youtube.com/results")
+  expect([...url.searchParams]).toEqual([["search_query", query]])
+  await results.close()
+  const drawer = page.getByRole("dialog")
+  await expect(drawer).not.toBeVisible()
+  await row.locator(".work").click()
+  const drawerLink = drawer.getByRole("link", { name: /Search YouTube/ })
+  await expect(drawerLink).toHaveAttribute("href", url.href)
+  await expect(drawerLink).toHaveAttribute("target", "_blank")
+  await drawer.getByRole("button", { name: "Next work" }).click()
+  await expect(drawerLink).toHaveAttribute("href", /Slavonic%20Dances/)
+  await page.keyboard.press("Escape")
+  await page.getByRole("searchbox").fill("Farandole")
+  const bizet = page.getByRole("link", { name: /Search YouTube for L’Arlésienne/ })
+  const href = await bizet.getAttribute("href")
+  expect(new URL(href!).searchParams.get("search_query")).toContain(
+    "L’Arlésienne Suites Nos. 1 & 2",
+  )
+})
+
 test("Blocked clipboard offers the search text for manual copy", async ({ page }) => {
   await page.getByRole("searchbox").fill("BWV 1042")
   await page.evaluate(() => Object.defineProperty(navigator, "clipboard", { value: undefined }))

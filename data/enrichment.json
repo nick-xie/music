@@ -1,0 +1,1616 @@
+[
+  {
+    "id": "frederic-chopin-ballade-1-in-g-minor-op-23",
+    "title": "Ballade No. 1 in G Minor",
+    "catalogue": "Op. 23",
+    "form": "Ballade",
+    "year": 1835,
+    "character": [
+      "Dramatic",
+      "Yearning",
+      "Virtuosic"
+    ]
+  },
+  {
+    "id": "frederic-chopin-etude-op-10-no-12-in-c-minor-revolutionary",
+    "title": "Étude in C Minor “Revolutionary”",
+    "catalogue": "Op. 10 No. 12",
+    "form": "Étude",
+    "character": [
+      "Dramatic",
+      "Rhythmic",
+      "Virtuosic"
+    ]
+  },
+  {
+    "id": "giacomo-puccini-un-bel-di-vedremo-madama-butterfly-act-ii-aria",
+    "title": "Un bel dì vedremo",
+    "form": "Aria",
+    "year": 1904,
+    "movements": [
+      "Madama Butterfly · Act II"
+    ],
+    "interpretation": "Vocal version",
+    "character": [
+      "Lyrical",
+      "Yearning",
+      "Tender"
+    ]
+  },
+  {
+    "id": "joseph-haydn-cello-concerto-no-1-in-c-major-mvt-3",
+    "title": "Cello Concerto No. 1 in C Major",
+    "catalogue": "Hob. VIIb:1",
+    "form": "Concerto",
+    "movements": [
+      "III. Allegro molto"
+    ],
+    "character": [
+      "Exuberant",
+      "Playful",
+      "Virtuosic"
+    ]
+  },
+  {
+    "id": "camille-saint-saens-introduction-rondo-capriccioso-op-28",
+    "title": "Introduction and Rondo Capriccioso",
+    "catalogue": "Op. 28",
+    "form": "Rondo",
+    "year": 1863,
+    "character": [
+      "Virtuosic",
+      "Rhythmic",
+      "Dance-like"
+    ]
+  },
+  {
+    "id": "edvard-grieg-holberg-suite-op-40-from-holberg-s-time",
+    "title": "Holberg Suite",
+    "catalogue": "Op. 40",
+    "form": "Suite",
+    "year": 1884,
+    "movements": [
+      "I. Praeludium"
+    ],
+    "character": [
+      "Rhythmic",
+      "Exuberant",
+      "Triumphant"
+    ]
+  },
+  {
+    "id": "edvard-grieg-piano-concerto-in-a-minor-op-16",
+    "title": "Piano Concerto in A Minor",
+    "catalogue": "Op. 16",
+    "form": "Concerto",
+    "year": 1868,
+    "character": [
+      "Grand",
+      "Lyrical",
+      "Dramatic"
+    ]
+  },
+  {
+    "id": "w-a-mozart-rondo-in-d-major-k-485",
+    "title": "Rondo in D Major",
+    "catalogue": "K. 485",
+    "form": "Rondo",
+    "year": 1786,
+    "character": [
+      "Playful",
+      "Dance-like",
+      "Lyrical"
+    ]
+  },
+  {
+    "id": "tomaso-vitali-chaconne",
+    "form": "Chaconne",
+    "character": [
+      "Dramatic",
+      "Solemn",
+      "Melancholic"
+    ]
+  },
+  {
+    "id": "antonin-dvorak-slavonik-dances-no-4-f-major",
+    "title": "Slavonic Dances No. 4 in F Major",
+    "catalogue": "Op. 46 No. 4",
+    "form": "Dance",
+    "character": [
+      "Folk-inspired",
+      "Dance-like",
+      "Playful"
+    ]
+  },
+  {
+    "id": "franz-schubert-three-marches-militaires-op-51-d-733-no-1-marche-militaire",
+    "title": "Marche Militaire No. 1",
+    "catalogue": "Op. 51 No. 1 · D. 733",
+    "form": "March",
+    "character": [
+      "Rhythmic",
+      "Playful",
+      "Exuberant"
+    ]
+  },
+  {
+    "id": "felix-mendelssohn-violin-concerto-in-e-minor-op-64",
+    "title": "Violin Concerto in E minor",
+    "catalogue": "Op. 64",
+    "form": "Concerto",
+    "year": 1844,
+    "character": [
+      "Lyrical",
+      "Yearning",
+      "Virtuosic"
+    ]
+  },
+  {
+    "id": "max-bruch-violin-concerto-no-1-in-g-minor-op-26",
+    "title": "Violin Concerto No. 1 in G minor",
+    "catalogue": "Op. 26",
+    "form": "Concerto",
+    "year": 1866,
+    "character": [
+      "Grand",
+      "Lyrical",
+      "Yearning"
+    ]
+  },
+  {
+    "id": "antonin-dvorak-water-goblin-op-107",
+    "title": "The Water Goblin",
+    "catalogue": "Op. 107",
+    "form": "Symphonic poem",
+    "year": 1896,
+    "character": [
+      "Dramatic",
+      "Folk-inspired",
+      "Rhythmic"
+    ]
+  },
+  {
+    "id": "johann-strauss-ii-morgenblatter-morning-papers-waltz-op-279",
+    "title": "Morgenblätter (Morning Papers Waltz)",
+    "catalogue": "Op. 279",
+    "form": "Waltz",
+    "year": 1863,
+    "character": [
+      "Dance-like",
+      "Exuberant",
+      "Lyrical"
+    ]
+  },
+  {
+    "id": "enrico-toselli-serenade",
+    "form": "Serenade",
+    "character": [
+      "Lyrical",
+      "Yearning"
+    ]
+  },
+  {
+    "id": "franz-lehar-merry-widow-overture",
+    "form": "Overture",
+    "character": [
+      "Exuberant",
+      "Dance-like",
+      "Playful"
+    ]
+  },
+  {
+    "id": "albert-keltelbey-bells-across-the-meadow",
+    "form": "Character piece",
+    "character": [
+      "Pastoral",
+      "Lyrical",
+      "Serene"
+    ]
+  },
+  {
+    "id": "ludwig-van-beethoven-symphony-3",
+    "title": "Symphony No. 3 in E-flat Major “Eroica”",
+    "catalogue": "Op. 55",
+    "form": "Symphony",
+    "year": 1804,
+    "character": [
+      "Grand",
+      "Triumphant",
+      "Dramatic"
+    ]
+  },
+  {
+    "id": "ludwig-van-beethoven-symphony-6",
+    "title": "Symphony No. 6 in F Major “Pastoral”",
+    "catalogue": "Op. 68",
+    "form": "Symphony",
+    "year": 1808,
+    "character": [
+      "Pastoral",
+      "Serene",
+      "Lyrical"
+    ]
+  },
+  {
+    "id": "ludwig-van-beethoven-symphony-7",
+    "title": "Symphony No. 7 in A Major",
+    "catalogue": "Op. 92",
+    "form": "Symphony",
+    "year": 1812,
+    "character": [
+      "Rhythmic",
+      "Exuberant",
+      "Dance-like"
+    ]
+  },
+  {
+    "id": "jean-sibelius-karelia-suite",
+    "catalogue": "Op. 11",
+    "form": "Suite",
+    "year": 1893,
+    "character": [
+      "Folk-inspired",
+      "Grand",
+      "Rhythmic"
+    ]
+  },
+  {
+    "id": "alexander-scriabin-romance-for-horn",
+    "form": "Romance",
+    "interpretation": "Cello arrangement",
+    "character": [
+      "Lyrical",
+      "Yearning",
+      "Tender"
+    ]
+  },
+  {
+    "id": "pablo-de-sarasate-zigeunerweisen-op-20",
+    "title": "Zigeunerweisen",
+    "catalogue": "Op. 20",
+    "form": "Rhapsody",
+    "year": 1878,
+    "character": [
+      "Virtuosic",
+      "Folk-inspired",
+      "Dramatic"
+    ]
+  },
+  {
+    "id": "franz-schubert-symphony-5",
+    "title": "Symphony No. 5 in B-flat Major",
+    "catalogue": "D. 485",
+    "form": "Symphony",
+    "year": 1816,
+    "character": [
+      "Playful",
+      "Serene",
+      "Lyrical"
+    ]
+  },
+  {
+    "id": "franz-schubert-symphony-8",
+    "title": "Symphony No. 8 in B Minor “Unfinished”",
+    "catalogue": "D. 759",
+    "form": "Symphony",
+    "year": 1822,
+    "movements": [
+      "I. Allegro moderato"
+    ],
+    "character": [
+      "Melancholic",
+      "Yearning",
+      "Dramatic"
+    ]
+  },
+  {
+    "id": "franz-schubert-standchen-serenade",
+    "title": "Ständchen (Serenade)",
+    "catalogue": "D. 957 No. 4",
+    "form": "Song",
+    "year": 1828,
+    "character": [
+      "Lyrical",
+      "Yearning",
+      "Tender"
+    ]
+  },
+  {
+    "id": "ernest-bloch-nigun-improvisation-from-baal-shem-three-pictures-of-hassidic-life",
+    "form": "Character piece",
+    "year": 1923,
+    "character": [
+      "Dramatic",
+      "Yearning",
+      "Folk-inspired"
+    ]
+  },
+  {
+    "id": "ludwig-van-beethoven-violin-concerto-in-d-major-op-61",
+    "title": "Violin Concerto in D Major",
+    "catalogue": "Op. 61",
+    "form": "Concerto",
+    "year": 1806,
+    "character": [
+      "Expansive",
+      "Lyrical",
+      "Virtuosic"
+    ]
+  },
+  {
+    "id": "dmitri-shostakovich-waltz-no-2",
+    "form": "Waltz",
+    "character": [
+      "Dance-like",
+      "Melancholic",
+      "Rhythmic"
+    ]
+  },
+  {
+    "id": "w-a-mozart-lacrimosa-from-requiem-in-d-minor-k-626",
+    "title": "Lacrimosa from Requiem in D Minor",
+    "catalogue": "K. 626",
+    "form": "Requiem",
+    "year": 1791,
+    "character": [
+      "Melancholic",
+      "Solemn",
+      "Dramatic"
+    ]
+  },
+  {
+    "id": "maurice-ravel-pavane-pour-une-infante-defunte",
+    "catalogue": "M. 19",
+    "form": "Pavane",
+    "year": 1899,
+    "interpretation": "Orchestral version",
+    "character": [
+      "Melancholic",
+      "Serene",
+      "Tender"
+    ]
+  },
+  {
+    "id": "gabriel-faure-pavane-op-50",
+    "title": "Pavane",
+    "catalogue": "Op. 50",
+    "form": "Pavane",
+    "year": 1887,
+    "character": [
+      "Melancholic",
+      "Lyrical",
+      "Dance-like"
+    ]
+  },
+  {
+    "id": "gabriel-faure-elegie-op-24",
+    "title": "Élégie",
+    "catalogue": "Op. 24",
+    "form": "Élégie",
+    "year": 1880,
+    "character": [
+      "Melancholic",
+      "Yearning",
+      "Dramatic"
+    ]
+  },
+  {
+    "id": "johannes-brahms-4-ballades-op-10",
+    "title": "Four Ballades",
+    "catalogue": "Op. 10",
+    "form": "Ballade",
+    "year": 1854,
+    "character": [
+      "Introspective",
+      "Melancholic",
+      "Dramatic"
+    ]
+  },
+  {
+    "id": "ludwig-van-beethoven-sonata-no-21-in-c-major-waldstein",
+    "title": "Piano Sonata No. 21 in C Major “Waldstein”",
+    "catalogue": "Op. 53",
+    "form": "Sonata",
+    "year": 1804,
+    "character": [
+      "Exuberant",
+      "Triumphant",
+      "Virtuosic"
+    ]
+  },
+  {
+    "id": "sergei-rachmaninoff-prelude-in-c-sharp-minor-op-3-no-2",
+    "title": "Prelude in C-sharp Minor",
+    "catalogue": "Op. 3 No. 2",
+    "form": "Prelude",
+    "year": 1892,
+    "character": [
+      "Dramatic",
+      "Grand",
+      "Solemn"
+    ]
+  },
+  {
+    "id": "felix-mendelssohn-rondo-capriccioso-op-14",
+    "title": "Rondo Capriccioso",
+    "catalogue": "Op. 14",
+    "form": "Rondo",
+    "character": [
+      "Playful",
+      "Exuberant",
+      "Virtuosic"
+    ]
+  },
+  {
+    "id": "ludwig-van-beethoven-sonata-no-8-op-13-pathetique",
+    "title": "Piano Sonata No. 8 in C Minor “Pathétique”",
+    "catalogue": "Op. 13",
+    "form": "Sonata",
+    "character": [
+      "Dramatic",
+      "Melancholic",
+      "Lyrical"
+    ]
+  },
+  {
+    "id": "claude-debussy-arabesque",
+    "form": "Arabesque",
+    "character": [
+      "Ethereal",
+      "Serene",
+      "Lyrical"
+    ]
+  },
+  {
+    "id": "franz-liszt-hungarian-rhapsody-no-2",
+    "catalogue": "S. 244 No. 2",
+    "form": "Rhapsody",
+    "year": 1847,
+    "character": [
+      "Folk-inspired",
+      "Virtuosic",
+      "Exuberant"
+    ]
+  },
+  {
+    "id": "pyotr-ilyich-tchaikovsky-piano-concerto-no-1-in-b-flat-major",
+    "catalogue": "Op. 23",
+    "form": "Concerto",
+    "year": 1875,
+    "character": [
+      "Grand",
+      "Triumphant",
+      "Virtuosic"
+    ]
+  },
+  {
+    "id": "johann-sebastian-bach-violin-concerto-in-e-major-bwv-1042",
+    "title": "Violin Concerto in E Major",
+    "catalogue": "BWV 1042",
+    "form": "Concerto",
+    "character": [
+      "Exuberant",
+      "Rhythmic",
+      "Contrapuntal"
+    ]
+  },
+  {
+    "id": "william-boyce-symphony-no-2-in-a-major-mvt-1",
+    "title": "Symphony No. 2 in A Major",
+    "form": "Symphony",
+    "movements": [
+      "I"
+    ],
+    "character": [
+      "Playful",
+      "Exuberant",
+      "Rhythmic"
+    ]
+  },
+  {
+    "id": "w-a-mozart-piano-concerto-no-21-in-c-major-k-467-mvt-2-andante",
+    "title": "Piano Concerto No. 21 in C Major",
+    "catalogue": "K. 467",
+    "form": "Concerto",
+    "year": 1785,
+    "movements": [
+      "II. Andante"
+    ],
+    "character": [
+      "Serene",
+      "Ethereal",
+      "Tender"
+    ]
+  },
+  {
+    "id": "maurice-ravel-bolero-m-81",
+    "title": "Boléro",
+    "catalogue": "M. 81",
+    "form": "Ballet",
+    "year": 1928,
+    "character": [
+      "Rhythmic",
+      "Dance-like",
+      "Grand"
+    ]
+  },
+  {
+    "id": "antonin-dvorak-symphony-no-8-in-g-major-op-88",
+    "title": "Symphony No. 8 in G Major",
+    "catalogue": "Op. 88",
+    "form": "Symphony",
+    "year": 1889,
+    "character": [
+      "Folk-inspired",
+      "Pastoral",
+      "Exuberant"
+    ]
+  },
+  {
+    "id": "antonin-dvorak-serenade-for-strings-in-e-major-op-22-mvt-2-tempo-di-valse-4-larghetto",
+    "title": "Serenade for Strings in E Major",
+    "catalogue": "Op. 22",
+    "form": "Serenade",
+    "year": 1875,
+    "movements": [
+      "II. Tempo di valse",
+      "IV. Larghetto"
+    ],
+    "character": [
+      "Dance-like",
+      "Lyrical",
+      "Yearning"
+    ]
+  },
+  {
+    "id": "antonin-dvorak-miniatures-drobnosti-op-75a",
+    "title": "Miniatures (Drobnosti)",
+    "catalogue": "Op. 75a",
+    "form": "Miniature",
+    "year": 1887,
+    "character": [
+      "Folk-inspired",
+      "Tender",
+      "Lyrical"
+    ]
+  },
+  {
+    "id": "antonio-vivaldi-concerto-for-lute-and-strings-in-d-major-rv-93-also-performed-on-guitar",
+    "title": "Concerto for Lute and Strings in D Major",
+    "catalogue": "RV 93",
+    "form": "Concerto",
+    "movements": [
+      "II. Largo"
+    ],
+    "interpretation": "Lute or guitar",
+    "character": [
+      "Serene",
+      "Tender",
+      "Lyrical"
+    ]
+  },
+  {
+    "id": "traditional-irish-the-last-rose-of-summer",
+    "form": "Song",
+    "character": [
+      "Melancholic",
+      "Lyrical",
+      "Folk-inspired"
+    ]
+  },
+  {
+    "id": "georges-bizet-l-arlesienne-suites-nos-1-2",
+    "title": "L’Arlésienne Suites Nos. 1 & 2",
+    "form": "Suite",
+    "movements": [
+      "Suite No. 1 · I. Prélude",
+      "Suite No. 2 · IV. Farandole",
+      "Suite No. 2 · I. Pastorale"
+    ],
+    "character": [
+      "Folk-inspired",
+      "Dance-like",
+      "Pastoral"
+    ]
+  },
+  {
+    "id": "johann-sebastian-bach-keyboard-concerto-no-3-in-d-major-bwv-1054",
+    "title": "Keyboard Concerto No. 3 in D Major",
+    "catalogue": "BWV 1054",
+    "form": "Concerto",
+    "character": [
+      "Exuberant",
+      "Virtuosic",
+      "Contrapuntal"
+    ]
+  },
+  {
+    "id": "sergei-rachmaninoff-piano-concerto-no-2-in-c-minor-op-18",
+    "title": "Piano Concerto No. 2 in C Minor",
+    "catalogue": "Op. 18",
+    "form": "Concerto",
+    "year": 1901,
+    "character": [
+      "Yearning",
+      "Grand",
+      "Expansive"
+    ]
+  },
+  {
+    "id": "frederic-chopin-nocturne-no-15-in-f-minor-op-55-no-1",
+    "title": "Nocturne No. 15 in F Minor",
+    "catalogue": "Op. 55 No. 1",
+    "form": "Nocturne",
+    "year": 1843,
+    "character": [
+      "Melancholic",
+      "Introspective",
+      "Tender"
+    ]
+  },
+  {
+    "id": "johann-sebastian-bach-chorale-prelude-wachet-auf-ruft-uns-die-stimme-bwv-645-orchestrated-by-respighi",
+    "title": "Wachet auf, ruft uns die Stimme",
+    "catalogue": "BWV 645",
+    "form": "Chorale prelude",
+    "interpretation": "Orchestration by Ottorino Respighi",
+    "character": [
+      "Contrapuntal",
+      "Serene",
+      "Lyrical"
+    ]
+  },
+  {
+    "id": "franz-liszt-concert-etude-no-3-in-d-flat-major-s-144-un-sospiro",
+    "title": "Concert Étude No. 3 in D-flat Major “Un sospiro”",
+    "catalogue": "S. 144 No. 3",
+    "form": "Étude",
+    "character": [
+      "Ethereal",
+      "Lyrical",
+      "Virtuosic"
+    ]
+  },
+  {
+    "id": "w-a-mozart-piano-sonata-no-11-in-a-major-k-331",
+    "title": "Piano Sonata No. 11 in A Major",
+    "catalogue": "K. 331",
+    "form": "Sonata",
+    "character": [
+      "Playful",
+      "Dance-like",
+      "Lyrical"
+    ]
+  },
+  {
+    "id": "antonio-vivaldi-trio-sonata-in-c-major-rv-82-concerto-for-lute-and-plucked-strings",
+    "title": "Trio Sonata in C Major",
+    "catalogue": "RV 82",
+    "form": "Sonata",
+    "interpretation": "Concerto for Lute and Plucked Strings",
+    "character": [
+      "Lyrical",
+      "Playful",
+      "Contrapuntal"
+    ]
+  },
+  {
+    "id": "w-a-mozart-piano-sonata-no-12-in-f-major-k-332-mvt-1-allegro",
+    "title": "Piano Sonata No. 12 in F Major",
+    "catalogue": "K. 332",
+    "form": "Sonata",
+    "movements": [
+      "I. Allegro"
+    ],
+    "character": [
+      "Playful",
+      "Lyrical",
+      "Exuberant"
+    ]
+  },
+  {
+    "id": "alexander-borodin-string-quartet-no-2-in-d-major-mvt-2-scherzo-3-nocturne",
+    "title": "String Quartet No. 2 in D Major",
+    "form": "Quartet",
+    "year": 1881,
+    "movements": [
+      "II. Scherzo",
+      "III. Nocturne"
+    ],
+    "character": [
+      "Playful",
+      "Lyrical",
+      "Tender"
+    ]
+  },
+  {
+    "id": "franz-schubert-violin-sonatina-no-1-in-d-major-op-137-no-1-d-384",
+    "title": "Violin Sonatina No. 1 in D Major",
+    "catalogue": "Op. 137 No. 1 · D. 384",
+    "form": "Sonatina",
+    "year": 1816,
+    "character": [
+      "Lyrical",
+      "Serene",
+      "Playful"
+    ]
+  },
+  {
+    "id": "emmanuel-chabrier-espana-rhapsody-for-orchestra",
+    "form": "Rhapsody",
+    "year": 1883,
+    "character": [
+      "Exuberant",
+      "Dance-like",
+      "Folk-inspired"
+    ]
+  },
+  {
+    "id": "niccolo-paganini-violin-concerto-no-2-in-b-minor-op-7-mvt-3-la-campanella",
+    "title": "Violin Concerto No. 2 in B Minor",
+    "catalogue": "Op. 7",
+    "form": "Concerto",
+    "movements": [
+      "III. La Campanella"
+    ],
+    "character": [
+      "Playful",
+      "Virtuosic",
+      "Rhythmic"
+    ]
+  },
+  {
+    "id": "horacio-salinas-alturas-inti-illimani",
+    "character": [
+      "Folk-inspired",
+      "Pastoral",
+      "Rhythmic"
+    ]
+  },
+  {
+    "id": "philip-glass-etude-no-6",
+    "form": "Étude",
+    "character": [
+      "Rhythmic",
+      "Introspective",
+      "Meditative"
+    ]
+  },
+  {
+    "id": "manuel-maria-ponce-estrellita-guitar-or-violin-arrangement",
+    "title": "Estrellita",
+    "form": "Song",
+    "interpretation": "Guitar or violin arrangement",
+    "character": [
+      "Lyrical",
+      "Yearning",
+      "Tender"
+    ]
+  },
+  {
+    "id": "frederick-delius-on-hearing-the-first-cuckoo-in-spring",
+    "form": "Symphonic poem",
+    "year": 1912,
+    "character": [
+      "Pastoral",
+      "Ethereal",
+      "Serene"
+    ]
+  },
+  {
+    "id": "eric-coates-by-the-sleepy-lagoon",
+    "form": "Character piece",
+    "year": 1930,
+    "character": [
+      "Lyrical",
+      "Serene",
+      "Pastoral"
+    ]
+  },
+  {
+    "id": "frederick-delius-sleigh-ride-winter-night",
+    "form": "Character piece",
+    "character": [
+      "Pastoral",
+      "Rhythmic",
+      "Tender"
+    ]
+  },
+  {
+    "id": "pyotr-ilyich-tchaikovsky-russian-dance-trepak-from-the-nutcracker-op-71",
+    "title": "Russian Dance (Trepak) from The Nutcracker",
+    "catalogue": "Op. 71",
+    "form": "Ballet",
+    "year": 1892,
+    "character": [
+      "Exuberant",
+      "Dance-like",
+      "Folk-inspired"
+    ]
+  },
+  {
+    "id": "leroy-anderson-sleigh-ride",
+    "form": "Character piece",
+    "year": 1948,
+    "character": [
+      "Playful",
+      "Rhythmic",
+      "Exuberant"
+    ]
+  },
+  {
+    "id": "johann-sebastian-bach-italian-concerto-in-f-major-bwv-971",
+    "title": "Italian Concerto in F Major",
+    "catalogue": "BWV 971",
+    "form": "Concerto",
+    "year": 1735,
+    "character": [
+      "Exuberant",
+      "Contrapuntal",
+      "Virtuosic"
+    ]
+  },
+  {
+    "id": "richard-wagner-prelude-to-tristan-und-isolde-wwv-90",
+    "title": "Prelude to Tristan und Isolde",
+    "catalogue": "WWV 90",
+    "form": "Prelude",
+    "year": 1859,
+    "character": [
+      "Yearning",
+      "Dramatic",
+      "Expansive"
+    ]
+  },
+  {
+    "id": "aram-khachaturian-adagio-of-spartacus-and-phrygia-from-spartacus",
+    "form": "Ballet",
+    "character": [
+      "Lyrical",
+      "Yearning",
+      "Expansive"
+    ]
+  },
+  {
+    "id": "johann-sebastian-bach-violin-concerto-in-a-minor-bwv-1041",
+    "title": "Violin Concerto in A Minor",
+    "catalogue": "BWV 1041",
+    "form": "Concerto",
+    "character": [
+      "Rhythmic",
+      "Contrapuntal",
+      "Dramatic"
+    ]
+  },
+  {
+    "id": "gustav-mahler-symphony-no-5-in-c-sharp-minor-mvt-4-adagietto",
+    "title": "Symphony No. 5 in C-sharp Minor",
+    "form": "Symphony",
+    "year": 1902,
+    "movements": [
+      "IV. Adagietto"
+    ],
+    "character": [
+      "Tender",
+      "Meditative",
+      "Yearning"
+    ]
+  },
+  {
+    "id": "robert-schumann-symphony-no-1-in-b-flat-major-op-38-spring",
+    "title": "Symphony No. 1 in B-flat Major “Spring”",
+    "catalogue": "Op. 38",
+    "form": "Symphony",
+    "year": 1841,
+    "character": [
+      "Pastoral",
+      "Exuberant",
+      "Grand"
+    ]
+  },
+  {
+    "id": "edward-elgar-serenade-for-strings-in-e-minor-op-20",
+    "title": "Serenade for Strings in E Minor",
+    "catalogue": "Op. 20",
+    "form": "Serenade",
+    "year": 1892,
+    "character": [
+      "Lyrical",
+      "Tender",
+      "Melancholic"
+    ]
+  },
+  {
+    "id": "edward-elgar-variations-on-an-original-theme-op-36-enigma-variations",
+    "title": "Enigma Variations",
+    "catalogue": "Op. 36",
+    "form": "Variations",
+    "year": 1899,
+    "character": [
+      "Grand",
+      "Lyrical",
+      "Introspective"
+    ]
+  },
+  {
+    "id": "edward-elgar-cello-concerto-in-e-minor-op-85",
+    "title": "Cello Concerto in E Minor",
+    "catalogue": "Op. 85",
+    "form": "Concerto",
+    "year": 1919,
+    "character": [
+      "Melancholic",
+      "Introspective",
+      "Yearning"
+    ]
+  },
+  {
+    "id": "christos-hatzis-arabesque",
+    "form": "Arabesque",
+    "character": [
+      "Virtuosic",
+      "Rhythmic"
+    ]
+  },
+  {
+    "id": "charles-gounod-faust",
+    "form": "Opera",
+    "year": 1859,
+    "character": [
+      "Dramatic",
+      "Grand",
+      "Lyrical"
+    ]
+  },
+  {
+    "id": "antonin-dvorak-piano-trio-no-4-in-e-minor-op-90-dumky",
+    "title": "Piano Trio No. 4 in E Minor “Dumky”",
+    "catalogue": "Op. 90",
+    "form": "Trio",
+    "year": 1891,
+    "character": [
+      "Folk-inspired",
+      "Melancholic",
+      "Dance-like"
+    ]
+  },
+  {
+    "id": "frederic-chopin-nocturne-no-13-in-c-minor-op-48-no-1",
+    "title": "Nocturne No. 13 in C Minor",
+    "catalogue": "Op. 48 No. 1",
+    "form": "Nocturne",
+    "year": 1841,
+    "character": [
+      "Dramatic",
+      "Melancholic",
+      "Grand"
+    ]
+  },
+  {
+    "id": "niccolo-paganini-violin-concerto-no-1-in-d-major-op-6",
+    "title": "Violin Concerto No. 1 in D Major",
+    "catalogue": "Op. 6",
+    "form": "Concerto",
+    "character": [
+      "Virtuosic",
+      "Playful",
+      "Exuberant"
+    ]
+  },
+  {
+    "id": "philip-glass-etude-no-2",
+    "form": "Étude",
+    "character": [
+      "Introspective",
+      "Meditative",
+      "Rhythmic"
+    ]
+  },
+  {
+    "id": "philip-glass-echorus-based-on-etude-no-2",
+    "year": 1995,
+    "character": [
+      "Ethereal",
+      "Meditative",
+      "Serene"
+    ]
+  },
+  {
+    "id": "pyotr-ilyich-tchaikovsky-pas-de-deux-from-the-nutcracker-op-71",
+    "title": "Pas de deux from The Nutcracker",
+    "catalogue": "Op. 71",
+    "form": "Ballet",
+    "year": 1892,
+    "character": [
+      "Expansive",
+      "Yearning",
+      "Lyrical"
+    ]
+  },
+  {
+    "id": "antonin-dvorak-song-to-the-moon-from-rusalka-op-114",
+    "title": "Song to the Moon from Rusalka",
+    "catalogue": "Op. 114",
+    "form": "Aria",
+    "year": 1900,
+    "character": [
+      "Yearning",
+      "Lyrical",
+      "Ethereal"
+    ]
+  },
+  {
+    "id": "pyotr-ilyich-tchaikovsky-swan-lake-suite-op-20a-mvt-2-4",
+    "title": "Swan Lake Suite",
+    "catalogue": "Op. 20a",
+    "form": "Suite",
+    "movements": [
+      "II",
+      "IV"
+    ],
+    "character": [
+      "Dance-like",
+      "Lyrical",
+      "Dramatic"
+    ]
+  },
+  {
+    "id": "camille-saint-saens-mon-c-ur-s-ouvre-a-ta-voix-from-samson-et-dalila-op-47",
+    "title": "Mon cœur s'ouvre à ta voix from Samson et Dalila",
+    "catalogue": "Op. 47",
+    "form": "Aria",
+    "character": [
+      "Yearning",
+      "Lyrical",
+      "Tender"
+    ]
+  },
+  {
+    "id": "manuel-maria-ponce-intermezzo-no-1-in-e-minor",
+    "form": "Intermezzo",
+    "character": [
+      "Introspective",
+      "Melancholic",
+      "Lyrical"
+    ]
+  },
+  {
+    "id": "frederic-chopin-nocturne-no-7-in-c-sharp-minor-op-27-no-1",
+    "title": "Nocturne No. 7 in C Sharp Minor",
+    "catalogue": "Op. 27 No. 1",
+    "form": "Nocturne",
+    "year": 1835,
+    "character": [
+      "Melancholic",
+      "Dramatic",
+      "Yearning"
+    ]
+  },
+  {
+    "id": "arcangelo-corelli-concerto-grosso-in-d-major-op-6-no-4",
+    "title": "Concerto Grosso in D Major",
+    "catalogue": "Op. 6 No. 4",
+    "form": "Concerto grosso",
+    "character": [
+      "Rhythmic",
+      "Contrapuntal",
+      "Exuberant"
+    ]
+  },
+  {
+    "id": "george-frideric-handel-concerto-grosso-in-g-major-op-6-no-1-hwv-319",
+    "title": "Concerto Grosso in G Major",
+    "catalogue": "Op. 6 No. 1 · HWV 319",
+    "form": "Concerto grosso",
+    "year": 1739,
+    "character": [
+      "Grand",
+      "Contrapuntal",
+      "Playful"
+    ]
+  },
+  {
+    "id": "pyotr-ilyich-tchaikovsky-serenade-for-strings-in-c-major-op-48",
+    "title": "Serenade for Strings in C Major",
+    "catalogue": "Op. 48",
+    "form": "Serenade",
+    "year": 1880,
+    "character": [
+      "Grand",
+      "Dance-like",
+      "Lyrical"
+    ]
+  },
+  {
+    "id": "gabriel-faure-apres-un-reve-op-7-no-1",
+    "title": "Après un rêve",
+    "catalogue": "Op. 7 No. 1",
+    "form": "Song",
+    "interpretation": "Cello arrangement",
+    "character": [
+      "Yearning",
+      "Lyrical",
+      "Tender"
+    ]
+  },
+  {
+    "id": "benjamin-britten-cuckoo-from-friday-afternoons-op-7-no-7",
+    "title": "Cuckoo! from Friday Afternoons",
+    "catalogue": "Op. 7 No. 7",
+    "form": "Song",
+    "character": [
+      "Playful",
+      "Pastoral"
+    ]
+  },
+  {
+    "id": "frederic-chopin-prelude-no-4-in-e-minor-op-28",
+    "title": "Prelude No. 4 in E Minor",
+    "catalogue": "Op. 28 No. 4",
+    "form": "Prelude",
+    "character": [
+      "Melancholic",
+      "Introspective",
+      "Yearning"
+    ]
+  },
+  {
+    "id": "johann-sebastian-bach-sonata-no-1-for-viola-da-gamba-and-harpsichord-in-g-major-bwv-1027-mvt-3-andante",
+    "title": "Sonata No. 1 for Viola da Gamba and Harpsichord in G Major",
+    "catalogue": "BWV 1027",
+    "form": "Sonata",
+    "movements": [
+      "III. Andante"
+    ],
+    "character": [
+      "Serene",
+      "Meditative",
+      "Contrapuntal"
+    ]
+  },
+  {
+    "id": "johann-sebastian-bach-trio-sonata-in-g-major-bwv-1039-mvt-3-adagio-e-piano-4-presto",
+    "title": "Trio Sonata in G Major",
+    "catalogue": "BWV 1039",
+    "form": "Sonata",
+    "movements": [
+      "III. Adagio e piano",
+      "IV. Presto"
+    ],
+    "character": [
+      "Contrapuntal",
+      "Serene",
+      "Exuberant"
+    ]
+  },
+  {
+    "id": "andrew-lloyd-webber-pie-jesu-from-requiem",
+    "form": "Requiem",
+    "interpretation": "Cello arrangement",
+    "character": [
+      "Ethereal",
+      "Tender",
+      "Serene"
+    ]
+  },
+  {
+    "id": "johann-sebastian-bach-concerto-in-d-minor-bwv-974-after-alessandro-marcello-mvt-2-adagio",
+    "title": "Concerto in D Minor",
+    "catalogue": "BWV 974",
+    "form": "Concerto",
+    "movements": [
+      "II. Adagio"
+    ],
+    "interpretation": "After Alessandro Marcello",
+    "character": [
+      "Melancholic",
+      "Introspective",
+      "Lyrical"
+    ]
+  },
+  {
+    "id": "w-a-mozart-symphony-no-25-in-g-minor-k-183-mvt-1-allegro-con-brio",
+    "title": "Symphony No. 25 in G Minor",
+    "catalogue": "K. 183",
+    "form": "Symphony",
+    "year": 1773,
+    "movements": [
+      "I. Allegro con brio"
+    ],
+    "character": [
+      "Dramatic",
+      "Rhythmic",
+      "Virtuosic"
+    ]
+  },
+  {
+    "id": "benjamin-britten-the-young-person-s-guide-to-the-orchestra-op-34",
+    "title": "The Young Person's Guide to the Orchestra",
+    "catalogue": "Op. 34",
+    "form": "Variations",
+    "year": 1945,
+    "character": [
+      "Playful",
+      "Grand",
+      "Contrapuntal"
+    ]
+  },
+  {
+    "id": "benjamin-britten-simple-symphony-op-4-mvt-2-playful-pizzicato",
+    "title": "Simple Symphony",
+    "catalogue": "Op. 4",
+    "form": "Symphony",
+    "year": 1934,
+    "movements": [
+      "II. Playful Pizzicato"
+    ],
+    "character": [
+      "Playful",
+      "Rhythmic",
+      "Exuberant"
+    ]
+  },
+  {
+    "id": "johann-sebastian-bach-cantata-wachet-auf-ruft-uns-die-stimme-bwv-140-mvt-1-4",
+    "title": "Wachet auf, ruft uns die Stimme",
+    "catalogue": "BWV 140",
+    "form": "Cantata",
+    "year": 1731,
+    "movements": [
+      "I",
+      "IV"
+    ],
+    "character": [
+      "Contrapuntal",
+      "Solemn",
+      "Grand"
+    ]
+  },
+  {
+    "id": "dag-wiren-serenade-for-strings-op-11",
+    "title": "Serenade for Strings",
+    "catalogue": "Op. 11",
+    "form": "Serenade",
+    "year": 1937,
+    "character": [
+      "Exuberant",
+      "Rhythmic",
+      "Playful"
+    ]
+  },
+  {
+    "id": "fritz-kreisler-praeludium-and-allegro-in-the-style-of-pugnani",
+    "form": "Prelude",
+    "character": [
+      "Virtuosic",
+      "Dramatic",
+      "Grand"
+    ]
+  },
+  {
+    "id": "ludwig-van-beethoven-piano-sonata-no-1-in-f-minor-op-2-no-1",
+    "title": "Piano Sonata No. 1 in F Minor",
+    "catalogue": "Op. 2 No. 1",
+    "form": "Sonata",
+    "year": 1795,
+    "character": [
+      "Dramatic",
+      "Rhythmic",
+      "Virtuosic"
+    ]
+  },
+  {
+    "id": "francisco-tarrega-recuerdos-de-la-alhambra-guitar-or-violin-version",
+    "title": "Recuerdos de la Alhambra",
+    "form": "Character piece",
+    "interpretation": "Guitar or violin version",
+    "character": [
+      "Meditative",
+      "Yearning",
+      "Virtuosic"
+    ]
+  },
+  {
+    "id": "edvard-grieg-notturno-from-lyric-pieces-op-54-no-4",
+    "title": "Notturno from Lyric Pieces",
+    "catalogue": "Op. 54 No. 4",
+    "form": "Nocturne",
+    "character": [
+      "Ethereal",
+      "Serene",
+      "Pastoral"
+    ]
+  },
+  {
+    "id": "jacques-offenbach-barcarolle-belle-nuit-o-nuit-d-amour-from-les-contes-d-hoffmann",
+    "form": "Barcarolle",
+    "character": [
+      "Lyrical",
+      "Serene",
+      "Ethereal"
+    ]
+  },
+  {
+    "id": "ludwig-van-beethoven-egmont-overture-op-84",
+    "title": "Egmont Overture",
+    "catalogue": "Op. 84",
+    "form": "Overture",
+    "year": 1810,
+    "character": [
+      "Dramatic",
+      "Triumphant",
+      "Grand"
+    ]
+  },
+  {
+    "id": "sergei-rachmaninoff-symphony-no-2-in-e-minor-op-27-mvt-3-adagio",
+    "title": "Symphony No. 2 in E Minor",
+    "catalogue": "Op. 27",
+    "form": "Symphony",
+    "year": 1907,
+    "movements": [
+      "III. Adagio"
+    ],
+    "character": [
+      "Yearning",
+      "Lyrical",
+      "Expansive"
+    ]
+  },
+  {
+    "id": "pyotr-ilyich-tchaikovsky-string-quartet-no-1-in-d-major-op-11-mvt-2-andante-cantabile",
+    "title": "String Quartet No. 1 in D Major",
+    "catalogue": "Op. 11",
+    "form": "Quartet",
+    "year": 1871,
+    "movements": [
+      "II. Andante cantabile"
+    ],
+    "character": [
+      "Lyrical",
+      "Tender",
+      "Folk-inspired"
+    ]
+  },
+  {
+    "id": "samuel-dushkin-sicilienne-traditionally-attributed-to-maria-theresia-von-paradis",
+    "title": "Sicilienne (traditionally attributed to Maria Theresia von Paradis)",
+    "form": "Sicilienne",
+    "character": [
+      "Lyrical",
+      "Tender",
+      "Dance-like"
+    ]
+  },
+  {
+    "id": "florence-price-string-quartet-no-2-in-a-minor-mvt-2-andante-cantabile",
+    "title": "String Quartet No. 2 in A Minor",
+    "form": "Quartet",
+    "movements": [
+      "II. Andante cantabile"
+    ],
+    "character": [
+      "Lyrical",
+      "Tender",
+      "Folk-inspired"
+    ]
+  },
+  {
+    "id": "alain-lefevre-elou",
+    "character": [
+      "Lyrical",
+      "Tender"
+    ]
+  },
+  {
+    "id": "antonin-dvorak-string-quartet-no-12-in-f-major-op-96-american-mvt-2-lento",
+    "title": "String Quartet No. 12 in F Major “American”",
+    "catalogue": "Op. 96",
+    "form": "Quartet",
+    "year": 1893,
+    "movements": [
+      "II. Lento"
+    ],
+    "character": [
+      "Melancholic",
+      "Yearning",
+      "Lyrical"
+    ]
+  },
+  {
+    "id": "dmitri-shostakovich-symphony-no-5-in-d-minor-op-47-mvt-3-largo-especially-m-90",
+    "title": "Symphony No. 5 in D Minor",
+    "catalogue": "Op. 47",
+    "form": "Symphony",
+    "year": 1937,
+    "movements": [
+      "III. Largo (especially m. 90)"
+    ],
+    "character": [
+      "Melancholic",
+      "Dramatic",
+      "Yearning"
+    ]
+  },
+  {
+    "id": "pyotr-ilyich-tchaikovsky-romeo-and-juliet-fantasy-overture",
+    "form": "Overture",
+    "character": [
+      "Dramatic",
+      "Yearning",
+      "Expansive"
+    ]
+  },
+  {
+    "id": "pyotr-ilyich-tchaikovsky-symphony-no-5-in-e-minor-op-64-mvt-3-valse",
+    "title": "Symphony No. 5 in E Minor",
+    "catalogue": "Op. 64",
+    "form": "Symphony",
+    "year": 1888,
+    "movements": [
+      "III. Valse"
+    ],
+    "character": [
+      "Dance-like",
+      "Lyrical",
+      "Melancholic"
+    ]
+  },
+  {
+    "id": "w-a-mozart-clarinet-concerto-in-a-major-k-622-mvt-3-rondo-allegro",
+    "title": "Clarinet Concerto in A Major",
+    "catalogue": "K. 622",
+    "form": "Concerto",
+    "year": 1791,
+    "movements": [
+      "III. Rondo: Allegro"
+    ],
+    "character": [
+      "Playful",
+      "Exuberant",
+      "Virtuosic"
+    ]
+  },
+  {
+    "id": "johann-sebastian-bach-orchestral-suite-no-2-in-b-minor-bwv-1067-mvt-7-badinerie",
+    "title": "Orchestral Suite No. 2 in B Minor",
+    "catalogue": "BWV 1067",
+    "form": "Suite",
+    "movements": [
+      "VII. Badinerie"
+    ],
+    "character": [
+      "Playful",
+      "Virtuosic",
+      "Rhythmic"
+    ]
+  },
+  {
+    "id": "w-a-mozart-symphony-no-35-in-d-major-k-385-haffner",
+    "title": "Symphony No. 35 in D Major “Haffner”",
+    "catalogue": "K. 385",
+    "form": "Symphony",
+    "year": 1782,
+    "character": [
+      "Exuberant",
+      "Grand",
+      "Rhythmic"
+    ]
+  },
+  {
+    "id": "w-a-mozart-piano-concerto-no-23-in-a-major-k-488",
+    "title": "Piano Concerto No. 23 in A Major",
+    "catalogue": "K. 488",
+    "form": "Concerto",
+    "year": 1786,
+    "character": [
+      "Lyrical",
+      "Tender",
+      "Playful"
+    ]
+  },
+  {
+    "id": "augusta-holmes-la-nuit-et-l-amour-from-ludus-pro-patria",
+    "form": "Symphonic poem",
+    "character": [
+      "Ethereal",
+      "Lyrical",
+      "Yearning"
+    ]
+  },
+  {
+    "id": "johann-sebastian-bach-keyboard-concerto-no-5-in-f-minor-bwv-1056-mvt-2-largo",
+    "title": "Keyboard Concerto No. 5 in F Minor",
+    "catalogue": "BWV 1056",
+    "form": "Concerto",
+    "movements": [
+      "II. Largo"
+    ],
+    "character": [
+      "Serene",
+      "Lyrical",
+      "Tender"
+    ]
+  },
+  {
+    "id": "camille-saint-saens-cello-concerto-no-1-in-a-minor-op-33-mvt-3-tempo-primo",
+    "title": "Cello Concerto No. 1 in A Minor",
+    "catalogue": "Op. 33",
+    "form": "Concerto",
+    "year": 1872,
+    "movements": [
+      "III. Tempo primo"
+    ],
+    "character": [
+      "Dramatic",
+      "Virtuosic",
+      "Rhythmic"
+    ]
+  },
+  {
+    "id": "ludwig-van-beethoven-piano-concerto-no-4-in-g-major-op-58-mvt-3-rondo-vivace",
+    "title": "Piano Concerto No. 4 in G Major",
+    "catalogue": "Op. 58",
+    "form": "Concerto",
+    "year": 1806,
+    "movements": [
+      "III. Rondo: Vivace"
+    ],
+    "character": [
+      "Playful",
+      "Exuberant",
+      "Virtuosic"
+    ]
+  },
+  {
+    "id": "joseph-haydn-symphony-no-104-in-d-major-london-hob-i-104-mvt-4-spiritoso",
+    "title": "Symphony No. 104 in D Major “London”",
+    "catalogue": "Hob. I:104",
+    "form": "Symphony",
+    "year": 1795,
+    "movements": [
+      "IV. Spiritoso"
+    ],
+    "character": [
+      "Exuberant",
+      "Folk-inspired",
+      "Rhythmic"
+    ]
+  },
+  {
+    "id": "frederic-chopin-polonaise-no-4-in-c-minor-op-40-no-2",
+    "title": "Polonaise No. 4 in C Minor",
+    "catalogue": "Op. 40 No. 2",
+    "form": "Polonaise",
+    "year": 1839,
+    "character": [
+      "Dance-like",
+      "Solemn",
+      "Melancholic"
+    ]
+  },
+  {
+    "id": "jean-sibelius-symphony-no-1-in-e-minor-op-39-mvt-4-finale-quasi-una-fantasia",
+    "title": "Symphony No. 1 in E Minor",
+    "catalogue": "Op. 39",
+    "form": "Symphony",
+    "year": 1899,
+    "movements": [
+      "IV. Finale: Quasi una fantasia"
+    ],
+    "character": [
+      "Dramatic",
+      "Expansive",
+      "Grand"
+    ]
+  },
+  {
+    "id": "joseph-haydn-scherzando-no-1-in-f-major-hob-ii-33",
+    "catalogue": "Hob. II:33",
+    "form": "Scherzando",
+    "character": [
+      "Playful",
+      "Rhythmic"
+    ]
+  }
+]

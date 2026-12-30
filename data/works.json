@@ -1,0 +1,954 @@
+[
+  {
+    "id": "frederic-chopin-ballade-1-in-g-minor-op-23",
+    "sourceTitle": "Ballade #1 in G Minor, Op. 23",
+    "composer": "Frederic Chopin",
+    "category": "Piano",
+    "era": "Romantic"
+  },
+  {
+    "id": "frederic-chopin-etude-op-10-no-12-in-c-minor-revolutionary",
+    "sourceTitle": "Etude Op. 10 No. 12 in C minor, \"Revolutionary\"",
+    "composer": "Frederic Chopin",
+    "category": "Piano",
+    "era": "Romantic"
+  },
+  {
+    "id": "giacomo-puccini-un-bel-di-vedremo-madama-butterfly-act-ii-aria",
+    "sourceTitle": "Un bel di vedremo - Madama Butterfly, Act II Aria",
+    "composer": "Giacomo Puccini",
+    "category": "Opera",
+    "era": "Romantic"
+  },
+  {
+    "id": "joseph-haydn-cello-concerto-no-1-in-c-major-mvt-3",
+    "sourceTitle": "Cello Concerto No.1 in C Major, mvt 3",
+    "composer": "Joseph Haydn",
+    "category": "Cello",
+    "era": "Baroque"
+  },
+  {
+    "id": "camille-saint-saens-introduction-rondo-capriccioso-op-28",
+    "sourceTitle": "Introduction + Rondo Capriccioso op. 28",
+    "composer": "Camille Saint-Saëns",
+    "category": "Violin",
+    "era": "Romantic"
+  },
+  {
+    "id": "edvard-grieg-holberg-suite-op-40-from-holberg-s-time",
+    "sourceTitle": "Holberg Suite, Op. 40 (\"From Holberg's Time\")",
+    "composer": "Edvard Grieg",
+    "category": "Orchestral",
+    "era": "Romantic"
+  },
+  {
+    "id": "edvard-grieg-piano-concerto-in-a-minor-op-16",
+    "sourceTitle": "Piano Concerto in A minor, Op.16",
+    "composer": "Edvard Grieg",
+    "category": "Piano",
+    "era": "Romantic"
+  },
+  {
+    "id": "w-a-mozart-rondo-in-d-major-k-485",
+    "sourceTitle": "Rondo in D Major, K.485",
+    "composer": "W.A. Mozart",
+    "category": "Piano",
+    "era": "Classical"
+  },
+  {
+    "id": "tomaso-vitali-chaconne",
+    "sourceTitle": "Chaconne",
+    "composer": "Tomaso Vitali",
+    "category": "Violin",
+    "era": "Baroque"
+  },
+  {
+    "id": "antonin-dvorak-slavonik-dances-no-4-f-major",
+    "sourceTitle": "Slavonik Dances No. 4, F Major",
+    "composer": "Antonin Dvorak",
+    "category": "Orchestral",
+    "era": "Romantic"
+  },
+  {
+    "id": "franz-schubert-three-marches-militaires-op-51-d-733-no-1-marche-militaire",
+    "sourceTitle": "Three Marches Militaires, Op. 51, D. 733 no. 1 \"Marche Militaire\"",
+    "composer": "Franz Schubert",
+    "category": "Orchestral",
+    "era": "Romantic"
+  },
+  {
+    "id": "felix-mendelssohn-violin-concerto-in-e-minor-op-64",
+    "sourceTitle": "Violin Concerto in E minor, Op. 64",
+    "composer": "Felix Mendelssohn",
+    "category": "Violin",
+    "era": "Romantic"
+  },
+  {
+    "id": "max-bruch-violin-concerto-no-1-in-g-minor-op-26",
+    "sourceTitle": "Violin Concerto No. 1 in G minor, Op. 26",
+    "composer": "Max Bruch",
+    "category": "Violin",
+    "era": "Romantic"
+  },
+  {
+    "id": "antonin-dvorak-water-goblin-op-107",
+    "sourceTitle": "Water Goblin Op. 107",
+    "composer": "Antonin Dvorak",
+    "category": "Orchestral",
+    "era": "Romantic"
+  },
+  {
+    "id": "johann-strauss-ii-morgenblatter-morning-papers-waltz-op-279",
+    "sourceTitle": "Morgenblätter (Morning Papers Waltz) op. 279",
+    "composer": "Johann Strauss II",
+    "category": "Orchestral",
+    "era": "Classical"
+  },
+  {
+    "id": "enrico-toselli-serenade",
+    "sourceTitle": "Serenade",
+    "composer": "Enrico Toselli",
+    "category": "Orchestral",
+    "era": "Other"
+  },
+  {
+    "id": "franz-lehar-merry-widow-overture",
+    "sourceTitle": "Merry Widow Overture",
+    "composer": "Franz Lehar",
+    "category": "Opera",
+    "era": "Romantic"
+  },
+  {
+    "id": "albert-keltelbey-bells-across-the-meadow",
+    "sourceTitle": "Bells Across the Meadow",
+    "composer": "Albert Keltelbey",
+    "category": "Orchestral",
+    "era": "Modern"
+  },
+  {
+    "id": "ludwig-van-beethoven-symphony-3",
+    "sourceTitle": "Symphony 3",
+    "composer": "Ludwig Van Beethoven",
+    "category": "Orchestral",
+    "era": "Classical"
+  },
+  {
+    "id": "ludwig-van-beethoven-symphony-6",
+    "sourceTitle": "Symphony 6",
+    "composer": "Ludwig Van Beethoven",
+    "category": "Orchestral",
+    "era": "Classical"
+  },
+  {
+    "id": "ludwig-van-beethoven-symphony-7",
+    "sourceTitle": "Symphony 7",
+    "composer": "Ludwig Van Beethoven",
+    "category": "Orchestral",
+    "era": "Classical"
+  },
+  {
+    "id": "jean-sibelius-karelia-suite",
+    "sourceTitle": "Karelia Suite",
+    "composer": "Jean Sibelius",
+    "category": "Orchestral",
+    "era": "Romantic"
+  },
+  {
+    "id": "alexander-scriabin-romance-for-horn",
+    "sourceTitle": "Romance for Horn",
+    "composer": "Alexander Scriabin",
+    "category": "Cello",
+    "era": "Romantic"
+  },
+  {
+    "id": "pablo-de-sarasate-zigeunerweisen-op-20",
+    "sourceTitle": "Zigeunerweisen Op.20",
+    "composer": "Pablo De Sarasate",
+    "category": "Violin",
+    "era": "Romantic"
+  },
+  {
+    "id": "franz-schubert-symphony-5",
+    "sourceTitle": "Symphony 5",
+    "composer": "Franz Schubert",
+    "category": "Orchestral",
+    "era": "Romantic"
+  },
+  {
+    "id": "franz-schubert-symphony-8",
+    "sourceTitle": "Symphony 8",
+    "composer": "Franz Schubert",
+    "category": "Orchestral",
+    "era": "Romantic"
+  },
+  {
+    "id": "franz-schubert-standchen-serenade",
+    "sourceTitle": "Standchen (Serenade)",
+    "composer": "Franz Schubert",
+    "category": "Orchestral",
+    "era": "Romantic"
+  },
+  {
+    "id": "ernest-bloch-nigun-improvisation-from-baal-shem-three-pictures-of-hassidic-life",
+    "sourceTitle": "Nigun (Improvisation) from Baal Shem: Three Pictures of Hassidic Life",
+    "composer": "Ernest Bloch",
+    "category": "Violin",
+    "era": "Modern"
+  },
+  {
+    "id": "ludwig-van-beethoven-violin-concerto-in-d-major-op-61",
+    "sourceTitle": "Violin Concerto in D major Op. 61",
+    "composer": "Ludwig Van Beethoven",
+    "category": "Violin",
+    "era": "Classical"
+  },
+  {
+    "id": "dmitri-shostakovich-waltz-no-2",
+    "sourceTitle": "Waltz No. 2",
+    "composer": "Dmitri Shostakovich",
+    "category": "Orchestral",
+    "era": "Romantic"
+  },
+  {
+    "id": "w-a-mozart-lacrimosa-from-requiem-in-d-minor-k-626",
+    "sourceTitle": "Lacrimosa from Requiem in D minor, K. 626",
+    "composer": "W.A. Mozart",
+    "category": "Vocal",
+    "era": "Classical"
+  },
+  {
+    "id": "maurice-ravel-pavane-pour-une-infante-defunte",
+    "sourceTitle": "Pavane pour une infante défunte",
+    "composer": "Maurice Ravel",
+    "category": "Orchestral",
+    "era": "Romantic"
+  },
+  {
+    "id": "gabriel-faure-pavane-op-50",
+    "sourceTitle": "Pavane Op. 50",
+    "composer": "Gabriel Faure",
+    "category": "Orchestral",
+    "era": "Romantic"
+  },
+  {
+    "id": "gabriel-faure-elegie-op-24",
+    "sourceTitle": "Elegie Op. 24",
+    "composer": "Gabriel Faure",
+    "category": "Cello",
+    "era": "Romantic"
+  },
+  {
+    "id": "johannes-brahms-4-ballades-op-10",
+    "sourceTitle": "4 Ballades Op. 10",
+    "composer": "Johannes Brahms",
+    "category": "Piano",
+    "era": "Romantic"
+  },
+  {
+    "id": "ludwig-van-beethoven-sonata-no-21-in-c-major-waldstein",
+    "sourceTitle": "Sonata No. 21 in C Major, \"Waldstein\"",
+    "composer": "Ludwig Van Beethoven",
+    "category": "Piano",
+    "era": "Classical"
+  },
+  {
+    "id": "sergei-rachmaninoff-prelude-in-c-sharp-minor-op-3-no-2",
+    "sourceTitle": "Prelude in C Sharp Minor Op. 3 No. 2",
+    "composer": "Sergei Rachmaninoff",
+    "category": "Piano",
+    "era": "Romantic"
+  },
+  {
+    "id": "felix-mendelssohn-rondo-capriccioso-op-14",
+    "sourceTitle": "Rondo Capriccioso, Op. 14",
+    "composer": "Felix Mendelssohn",
+    "category": "Piano",
+    "era": "Romantic"
+  },
+  {
+    "id": "ludwig-van-beethoven-sonata-no-8-op-13-pathetique",
+    "sourceTitle": "Sonata No. 8 Op. 13 (Pathetique)",
+    "composer": "Ludwig Van Beethoven",
+    "category": "Piano",
+    "era": "Classical"
+  },
+  {
+    "id": "claude-debussy-arabesque",
+    "sourceTitle": "Arabesque",
+    "composer": "Claude Debussy",
+    "category": "Piano",
+    "era": "Romantic"
+  },
+  {
+    "id": "franz-liszt-hungarian-rhapsody-no-2",
+    "sourceTitle": "Hungarian Rhapsody No. 2",
+    "composer": "Franz Liszt",
+    "category": "Piano",
+    "era": "Romantic"
+  },
+  {
+    "id": "pyotr-ilyich-tchaikovsky-piano-concerto-no-1-in-b-flat-major",
+    "sourceTitle": "Piano Concerto No. 1 in B Flat Major",
+    "composer": "Pyotr Ilyich Tchaikovsky",
+    "category": "Piano",
+    "era": "Romantic"
+  },
+  {
+    "id": "johann-sebastian-bach-violin-concerto-in-e-major-bwv-1042",
+    "sourceTitle": "Violin Concerto in E Major, BWV 1042",
+    "composer": "Johann Sebastian Bach",
+    "category": "Violin",
+    "era": "Baroque"
+  },
+  {
+    "id": "william-boyce-symphony-no-2-in-a-major-mvt-1",
+    "sourceTitle": "Symphony No. 2 in A Major mvt 1",
+    "composer": "William Boyce",
+    "category": "Orchestral",
+    "era": "Classical"
+  },
+  {
+    "id": "w-a-mozart-piano-concerto-no-21-in-c-major-k-467-mvt-2-andante",
+    "sourceTitle": "Piano Concerto No. 21 in C Major, K. 467, mvt 2 (Andante)",
+    "composer": "W.A. Mozart",
+    "category": "Piano",
+    "era": "Classical"
+  },
+  {
+    "id": "maurice-ravel-bolero-m-81",
+    "sourceTitle": "Boléro, M. 81",
+    "composer": "Maurice Ravel",
+    "category": "Orchestral",
+    "era": "Modern"
+  },
+  {
+    "id": "antonin-dvorak-symphony-no-8-in-g-major-op-88",
+    "sourceTitle": "Symphony No. 8 in G Major, Op. 88",
+    "composer": "Antonin Dvorak",
+    "category": "Orchestral",
+    "era": "Romantic"
+  },
+  {
+    "id": "antonin-dvorak-serenade-for-strings-in-e-major-op-22-mvt-2-tempo-di-valse-4-larghetto",
+    "sourceTitle": "Serenade for Strings in E Major, Op. 22, mvt 2 (Tempo di valse) & 4 (Larghetto)",
+    "composer": "Antonin Dvorak",
+    "category": "Orchestral",
+    "era": "Romantic"
+  },
+  {
+    "id": "antonin-dvorak-miniatures-drobnosti-op-75a",
+    "sourceTitle": "Miniatures (Drobnosti), Op. 75a",
+    "composer": "Antonin Dvorak",
+    "category": "Chamber",
+    "era": "Romantic"
+  },
+  {
+    "id": "antonio-vivaldi-concerto-for-lute-and-strings-in-d-major-rv-93-also-performed-on-guitar",
+    "sourceTitle": "Concerto for Lute and Strings in D Major, RV 93 (also performed on guitar)",
+    "composer": "Antonio Vivaldi",
+    "category": "Guitar/Lute",
+    "era": "Baroque"
+  },
+  {
+    "id": "traditional-irish-the-last-rose-of-summer",
+    "sourceTitle": "The Last Rose of Summer",
+    "composer": "Traditional (Irish)",
+    "category": "Vocal",
+    "era": "Other"
+  },
+  {
+    "id": "georges-bizet-l-arlesienne-suites-nos-1-2",
+    "sourceTitle": "L'Arlésienne Suites Nos. 1 & 2",
+    "composer": "Georges Bizet",
+    "category": "Orchestral",
+    "era": "Romantic"
+  },
+  {
+    "id": "johann-sebastian-bach-keyboard-concerto-no-3-in-d-major-bwv-1054",
+    "sourceTitle": "Keyboard Concerto No. 3 in D Major, BWV 1054",
+    "composer": "Johann Sebastian Bach",
+    "category": "Piano",
+    "era": "Baroque"
+  },
+  {
+    "id": "sergei-rachmaninoff-piano-concerto-no-2-in-c-minor-op-18",
+    "sourceTitle": "Piano Concerto No. 2 in C Minor, Op. 18",
+    "composer": "Sergei Rachmaninoff",
+    "category": "Piano",
+    "era": "Romantic"
+  },
+  {
+    "id": "frederic-chopin-nocturne-no-15-in-f-minor-op-55-no-1",
+    "sourceTitle": "Nocturne No. 15 in F Minor, Op. 55 No. 1",
+    "composer": "Frederic Chopin",
+    "category": "Piano",
+    "era": "Romantic"
+  },
+  {
+    "id": "johann-sebastian-bach-chorale-prelude-wachet-auf-ruft-uns-die-stimme-bwv-645-orchestrated-by-respighi",
+    "sourceTitle": "Chorale Prelude \"Wachet auf, ruft uns die Stimme\", BWV 645 (orchestrated by Respighi)",
+    "composer": "Johann Sebastian Bach",
+    "category": "Orchestral",
+    "era": "Baroque"
+  },
+  {
+    "id": "franz-liszt-concert-etude-no-3-in-d-flat-major-s-144-un-sospiro",
+    "sourceTitle": "Concert Étude No. 3 in D Flat Major, S. 144 (Un sospiro)",
+    "composer": "Franz Liszt",
+    "category": "Piano",
+    "era": "Romantic"
+  },
+  {
+    "id": "w-a-mozart-piano-sonata-no-11-in-a-major-k-331",
+    "sourceTitle": "Piano Sonata No. 11 in A Major, K. 331",
+    "composer": "W.A. Mozart",
+    "category": "Piano",
+    "era": "Classical"
+  },
+  {
+    "id": "antonio-vivaldi-trio-sonata-in-c-major-rv-82-concerto-for-lute-and-plucked-strings",
+    "sourceTitle": "Trio Sonata in C Major, RV 82 (Concerto for Lute and Plucked Strings)",
+    "composer": "Antonio Vivaldi",
+    "category": "Guitar/Lute",
+    "era": "Baroque"
+  },
+  {
+    "id": "w-a-mozart-piano-sonata-no-12-in-f-major-k-332-mvt-1-allegro",
+    "sourceTitle": "Piano Sonata No. 12 in F Major, K. 332, mvt 1 (Allegro)",
+    "composer": "W.A. Mozart",
+    "category": "Piano",
+    "era": "Classical"
+  },
+  {
+    "id": "alexander-borodin-string-quartet-no-2-in-d-major-mvt-2-scherzo-3-nocturne",
+    "sourceTitle": "String Quartet No. 2 in D Major, mvt 2 (Scherzo) & 3 (Nocturne)",
+    "composer": "Alexander Borodin",
+    "category": "Chamber",
+    "era": "Romantic"
+  },
+  {
+    "id": "franz-schubert-violin-sonatina-no-1-in-d-major-op-137-no-1-d-384",
+    "sourceTitle": "Violin Sonatina No. 1 in D Major, Op. 137 No. 1, D. 384",
+    "composer": "Franz Schubert",
+    "category": "Violin",
+    "era": "Romantic"
+  },
+  {
+    "id": "emmanuel-chabrier-espana-rhapsody-for-orchestra",
+    "sourceTitle": "España, Rhapsody for Orchestra",
+    "composer": "Emmanuel Chabrier",
+    "category": "Orchestral",
+    "era": "Romantic"
+  },
+  {
+    "id": "niccolo-paganini-violin-concerto-no-2-in-b-minor-op-7-mvt-3-la-campanella",
+    "sourceTitle": "Violin Concerto No. 2 in B Minor, Op. 7, mvt 3 (La Campanella)",
+    "composer": "Niccolò Paganini",
+    "category": "Violin",
+    "era": "Romantic"
+  },
+  {
+    "id": "horacio-salinas-alturas-inti-illimani",
+    "sourceTitle": "Alturas (Inti-Illimani)",
+    "composer": "Horacio Salinas",
+    "category": "Winds",
+    "era": "Other"
+  },
+  {
+    "id": "philip-glass-etude-no-6",
+    "sourceTitle": "Étude No. 6",
+    "composer": "Philip Glass",
+    "category": "Piano",
+    "era": "Modern"
+  },
+  {
+    "id": "manuel-maria-ponce-estrellita-guitar-or-violin-arrangement",
+    "sourceTitle": "Estrellita (guitar or violin arrangement)",
+    "composer": "Manuel María Ponce",
+    "category": "Guitar/Lute",
+    "era": "Romantic"
+  },
+  {
+    "id": "frederick-delius-on-hearing-the-first-cuckoo-in-spring",
+    "sourceTitle": "On Hearing the First Cuckoo in Spring",
+    "composer": "Frederick Delius",
+    "category": "Orchestral",
+    "era": "Romantic"
+  },
+  {
+    "id": "eric-coates-by-the-sleepy-lagoon",
+    "sourceTitle": "By the Sleepy Lagoon",
+    "composer": "Eric Coates",
+    "category": "Orchestral",
+    "era": "Modern"
+  },
+  {
+    "id": "frederick-delius-sleigh-ride-winter-night",
+    "sourceTitle": "Sleigh Ride (Winter Night)",
+    "composer": "Frederick Delius",
+    "category": "Orchestral",
+    "era": "Romantic"
+  },
+  {
+    "id": "pyotr-ilyich-tchaikovsky-russian-dance-trepak-from-the-nutcracker-op-71",
+    "sourceTitle": "Russian Dance (Trepak) from The Nutcracker, Op. 71",
+    "composer": "Pyotr Ilyich Tchaikovsky",
+    "category": "Orchestral",
+    "era": "Romantic"
+  },
+  {
+    "id": "leroy-anderson-sleigh-ride",
+    "sourceTitle": "Sleigh Ride",
+    "composer": "Leroy Anderson",
+    "category": "Orchestral",
+    "era": "Modern"
+  },
+  {
+    "id": "johann-sebastian-bach-italian-concerto-in-f-major-bwv-971",
+    "sourceTitle": "Italian Concerto in F Major, BWV 971",
+    "composer": "Johann Sebastian Bach",
+    "category": "Piano",
+    "era": "Baroque"
+  },
+  {
+    "id": "richard-wagner-prelude-to-tristan-und-isolde-wwv-90",
+    "sourceTitle": "Prelude to Tristan und Isolde, WWV 90",
+    "composer": "Richard Wagner",
+    "category": "Orchestral",
+    "era": "Romantic"
+  },
+  {
+    "id": "aram-khachaturian-adagio-of-spartacus-and-phrygia-from-spartacus",
+    "sourceTitle": "Adagio of Spartacus and Phrygia from Spartacus",
+    "composer": "Aram Khachaturian",
+    "category": "Orchestral",
+    "era": "Romantic"
+  },
+  {
+    "id": "johann-sebastian-bach-violin-concerto-in-a-minor-bwv-1041",
+    "sourceTitle": "Violin Concerto in A Minor, BWV 1041",
+    "composer": "Johann Sebastian Bach",
+    "category": "Violin",
+    "era": "Baroque"
+  },
+  {
+    "id": "gustav-mahler-symphony-no-5-in-c-sharp-minor-mvt-4-adagietto",
+    "sourceTitle": "Symphony No. 5 in C Sharp Minor, mvt 4 (Adagietto)",
+    "composer": "Gustav Mahler",
+    "category": "Orchestral",
+    "era": "Romantic"
+  },
+  {
+    "id": "robert-schumann-symphony-no-1-in-b-flat-major-op-38-spring",
+    "sourceTitle": "Symphony No. 1 in B Flat Major, Op. 38 (Spring)",
+    "composer": "Robert Schumann",
+    "category": "Orchestral",
+    "era": "Romantic"
+  },
+  {
+    "id": "edward-elgar-serenade-for-strings-in-e-minor-op-20",
+    "sourceTitle": "Serenade for Strings in E Minor, Op. 20",
+    "composer": "Edward Elgar",
+    "category": "Orchestral",
+    "era": "Romantic"
+  },
+  {
+    "id": "edward-elgar-variations-on-an-original-theme-op-36-enigma-variations",
+    "sourceTitle": "Variations on an Original Theme, Op. 36 (Enigma Variations)",
+    "composer": "Edward Elgar",
+    "category": "Orchestral",
+    "era": "Romantic"
+  },
+  {
+    "id": "edward-elgar-cello-concerto-in-e-minor-op-85",
+    "sourceTitle": "Cello Concerto in E Minor, Op. 85",
+    "composer": "Edward Elgar",
+    "category": "Cello",
+    "era": "Romantic"
+  },
+  {
+    "id": "christos-hatzis-arabesque",
+    "sourceTitle": "Arabesque",
+    "composer": "Christos Hatzis",
+    "category": "Violin",
+    "era": "Modern"
+  },
+  {
+    "id": "charles-gounod-faust",
+    "sourceTitle": "Faust",
+    "composer": "Charles Gounod",
+    "category": "Opera",
+    "era": "Romantic"
+  },
+  {
+    "id": "antonin-dvorak-piano-trio-no-4-in-e-minor-op-90-dumky",
+    "sourceTitle": "Piano Trio No. 4 in E Minor, Op. 90 (Dumky)",
+    "composer": "Antonin Dvorak",
+    "category": "Chamber",
+    "era": "Romantic"
+  },
+  {
+    "id": "frederic-chopin-nocturne-no-13-in-c-minor-op-48-no-1",
+    "sourceTitle": "Nocturne No. 13 in C Minor, Op. 48 No. 1",
+    "composer": "Frederic Chopin",
+    "category": "Piano",
+    "era": "Romantic"
+  },
+  {
+    "id": "niccolo-paganini-violin-concerto-no-1-in-d-major-op-6",
+    "sourceTitle": "Violin Concerto No. 1 in D Major, Op. 6",
+    "composer": "Niccolò Paganini",
+    "category": "Violin",
+    "era": "Romantic"
+  },
+  {
+    "id": "philip-glass-etude-no-2",
+    "sourceTitle": "Étude No. 2",
+    "composer": "Philip Glass",
+    "category": "Piano",
+    "era": "Modern"
+  },
+  {
+    "id": "philip-glass-echorus-based-on-etude-no-2",
+    "sourceTitle": "Echorus (based on Étude No. 2)",
+    "composer": "Philip Glass",
+    "category": "Orchestral",
+    "era": "Modern"
+  },
+  {
+    "id": "pyotr-ilyich-tchaikovsky-pas-de-deux-from-the-nutcracker-op-71",
+    "sourceTitle": "Pas de deux from The Nutcracker, Op. 71",
+    "composer": "Pyotr Ilyich Tchaikovsky",
+    "category": "Orchestral",
+    "era": "Romantic"
+  },
+  {
+    "id": "antonin-dvorak-song-to-the-moon-from-rusalka-op-114",
+    "sourceTitle": "Song to the Moon from Rusalka, Op. 114",
+    "composer": "Antonin Dvorak",
+    "category": "Opera",
+    "era": "Romantic"
+  },
+  {
+    "id": "pyotr-ilyich-tchaikovsky-swan-lake-suite-op-20a-mvt-2-4",
+    "sourceTitle": "Swan Lake Suite, Op. 20a, mvt 2 & 4",
+    "composer": "Pyotr Ilyich Tchaikovsky",
+    "category": "Orchestral",
+    "era": "Romantic"
+  },
+  {
+    "id": "camille-saint-saens-mon-c-ur-s-ouvre-a-ta-voix-from-samson-et-dalila-op-47",
+    "sourceTitle": "Mon cœur s'ouvre à ta voix from Samson et Dalila, Op. 47",
+    "composer": "Camille Saint-Saëns",
+    "category": "Opera",
+    "era": "Romantic"
+  },
+  {
+    "id": "manuel-maria-ponce-intermezzo-no-1-in-e-minor",
+    "sourceTitle": "Intermezzo No. 1 in E Minor",
+    "composer": "Manuel María Ponce",
+    "category": "Piano",
+    "era": "Romantic"
+  },
+  {
+    "id": "frederic-chopin-nocturne-no-7-in-c-sharp-minor-op-27-no-1",
+    "sourceTitle": "Nocturne No. 7 in C Sharp Minor, Op. 27 No. 1",
+    "composer": "Frederic Chopin",
+    "category": "Piano",
+    "era": "Romantic"
+  },
+  {
+    "id": "arcangelo-corelli-concerto-grosso-in-d-major-op-6-no-4",
+    "sourceTitle": "Concerto Grosso in D Major, Op. 6 No. 4",
+    "composer": "Arcangelo Corelli",
+    "category": "Orchestral",
+    "era": "Baroque"
+  },
+  {
+    "id": "george-frideric-handel-concerto-grosso-in-g-major-op-6-no-1-hwv-319",
+    "sourceTitle": "Concerto Grosso in G Major, Op. 6 No. 1, HWV 319",
+    "composer": "George Frideric Handel",
+    "category": "Orchestral",
+    "era": "Baroque"
+  },
+  {
+    "id": "pyotr-ilyich-tchaikovsky-serenade-for-strings-in-c-major-op-48",
+    "sourceTitle": "Serenade for Strings in C Major, Op. 48",
+    "composer": "Pyotr Ilyich Tchaikovsky",
+    "category": "Orchestral",
+    "era": "Romantic"
+  },
+  {
+    "id": "gabriel-faure-apres-un-reve-op-7-no-1",
+    "sourceTitle": "Après un rêve, Op. 7 No. 1",
+    "composer": "Gabriel Faure",
+    "category": "Cello",
+    "era": "Romantic"
+  },
+  {
+    "id": "benjamin-britten-cuckoo-from-friday-afternoons-op-7-no-7",
+    "sourceTitle": "Cuckoo! from Friday Afternoons, Op. 7 No. 7",
+    "composer": "Benjamin Britten",
+    "category": "Vocal",
+    "era": "Modern"
+  },
+  {
+    "id": "frederic-chopin-prelude-no-4-in-e-minor-op-28",
+    "sourceTitle": "Prelude No. 4 in E Minor, Op. 28",
+    "composer": "Frederic Chopin",
+    "category": "Piano",
+    "era": "Romantic"
+  },
+  {
+    "id": "johann-sebastian-bach-sonata-no-1-for-viola-da-gamba-and-harpsichord-in-g-major-bwv-1027-mvt-3-andante",
+    "sourceTitle": "Sonata No. 1 for Viola da Gamba and Harpsichord in G Major, BWV 1027, mvt 3 (Andante)",
+    "composer": "Johann Sebastian Bach",
+    "category": "Chamber",
+    "era": "Baroque"
+  },
+  {
+    "id": "johann-sebastian-bach-trio-sonata-in-g-major-bwv-1039-mvt-3-adagio-e-piano-4-presto",
+    "sourceTitle": "Trio Sonata in G Major, BWV 1039, mvt 3 (Adagio e piano) & 4 (Presto)",
+    "composer": "Johann Sebastian Bach",
+    "category": "Chamber",
+    "era": "Baroque"
+  },
+  {
+    "id": "andrew-lloyd-webber-pie-jesu-from-requiem",
+    "sourceTitle": "Pie Jesu from Requiem",
+    "composer": "Andrew Lloyd Webber",
+    "category": "Cello",
+    "era": "Modern"
+  },
+  {
+    "id": "johann-sebastian-bach-concerto-in-d-minor-bwv-974-after-alessandro-marcello-mvt-2-adagio",
+    "sourceTitle": "Concerto in D Minor, BWV 974 (after Alessandro Marcello), mvt 2 (Adagio)",
+    "composer": "Johann Sebastian Bach",
+    "category": "Piano",
+    "era": "Baroque"
+  },
+  {
+    "id": "w-a-mozart-symphony-no-25-in-g-minor-k-183-mvt-1-allegro-con-brio",
+    "sourceTitle": "Symphony No. 25 in G Minor, K. 183, mvt 1 (Allegro con brio)",
+    "composer": "W.A. Mozart",
+    "category": "Orchestral",
+    "era": "Classical"
+  },
+  {
+    "id": "benjamin-britten-the-young-person-s-guide-to-the-orchestra-op-34",
+    "sourceTitle": "The Young Person's Guide to the Orchestra, Op. 34",
+    "composer": "Benjamin Britten",
+    "category": "Orchestral",
+    "era": "Modern"
+  },
+  {
+    "id": "benjamin-britten-simple-symphony-op-4-mvt-2-playful-pizzicato",
+    "sourceTitle": "Simple Symphony, Op. 4, mvt 2 (Playful Pizzicato)",
+    "composer": "Benjamin Britten",
+    "category": "Orchestral",
+    "era": "Modern"
+  },
+  {
+    "id": "johann-sebastian-bach-cantata-wachet-auf-ruft-uns-die-stimme-bwv-140-mvt-1-4",
+    "sourceTitle": "Cantata \"Wachet auf, ruft uns die Stimme\", BWV 140, mvt 1 & 4",
+    "composer": "Johann Sebastian Bach",
+    "category": "Vocal",
+    "era": "Baroque"
+  },
+  {
+    "id": "dag-wiren-serenade-for-strings-op-11",
+    "sourceTitle": "Serenade for Strings, Op. 11",
+    "composer": "Dag Wirén",
+    "category": "Orchestral",
+    "era": "Modern"
+  },
+  {
+    "id": "fritz-kreisler-praeludium-and-allegro-in-the-style-of-pugnani",
+    "sourceTitle": "Praeludium and Allegro (in the style of Pugnani)",
+    "composer": "Fritz Kreisler",
+    "category": "Violin",
+    "era": "Romantic"
+  },
+  {
+    "id": "ludwig-van-beethoven-piano-sonata-no-1-in-f-minor-op-2-no-1",
+    "sourceTitle": "Piano Sonata No. 1 in F Minor, Op. 2 No. 1",
+    "composer": "Ludwig Van Beethoven",
+    "category": "Piano",
+    "era": "Classical"
+  },
+  {
+    "id": "francisco-tarrega-recuerdos-de-la-alhambra-guitar-or-violin-version",
+    "sourceTitle": "Recuerdos de la Alhambra (guitar or violin version)",
+    "composer": "Francisco Tárrega",
+    "category": "Guitar/Lute",
+    "era": "Romantic"
+  },
+  {
+    "id": "edvard-grieg-notturno-from-lyric-pieces-op-54-no-4",
+    "sourceTitle": "Notturno from Lyric Pieces, Op. 54 No. 4",
+    "composer": "Edvard Grieg",
+    "category": "Piano",
+    "era": "Romantic"
+  },
+  {
+    "id": "jacques-offenbach-barcarolle-belle-nuit-o-nuit-d-amour-from-les-contes-d-hoffmann",
+    "sourceTitle": "Barcarolle (Belle nuit, ô nuit d'amour) from Les Contes d'Hoffmann",
+    "composer": "Jacques Offenbach",
+    "category": "Opera",
+    "era": "Romantic"
+  },
+  {
+    "id": "ludwig-van-beethoven-egmont-overture-op-84",
+    "sourceTitle": "Egmont Overture, Op. 84",
+    "composer": "Ludwig Van Beethoven",
+    "category": "Orchestral",
+    "era": "Classical"
+  },
+  {
+    "id": "sergei-rachmaninoff-symphony-no-2-in-e-minor-op-27-mvt-3-adagio",
+    "sourceTitle": "Symphony No. 2 in E Minor, Op. 27, mvt 3 (Adagio)",
+    "composer": "Sergei Rachmaninoff",
+    "category": "Orchestral",
+    "era": "Romantic"
+  },
+  {
+    "id": "pyotr-ilyich-tchaikovsky-string-quartet-no-1-in-d-major-op-11-mvt-2-andante-cantabile",
+    "sourceTitle": "String Quartet No. 1 in D Major, Op. 11, mvt 2 (Andante cantabile)",
+    "composer": "Pyotr Ilyich Tchaikovsky",
+    "category": "Chamber",
+    "era": "Romantic"
+  },
+  {
+    "id": "samuel-dushkin-sicilienne-traditionally-attributed-to-maria-theresia-von-paradis",
+    "sourceTitle": "Sicilienne (traditionally attributed to Maria Theresia von Paradis)",
+    "composer": "Samuel Dushkin",
+    "category": "Violin",
+    "era": "Modern"
+  },
+  {
+    "id": "florence-price-string-quartet-no-2-in-a-minor-mvt-2-andante-cantabile",
+    "sourceTitle": "String Quartet No. 2 in A Minor, mvt 2 (Andante cantabile)",
+    "composer": "Florence Price",
+    "category": "Chamber",
+    "era": "Modern"
+  },
+  {
+    "id": "alain-lefevre-elou",
+    "sourceTitle": "Élou",
+    "composer": "Alain Lefèvre",
+    "category": "Piano",
+    "era": "Modern"
+  },
+  {
+    "id": "antonin-dvorak-string-quartet-no-12-in-f-major-op-96-american-mvt-2-lento",
+    "sourceTitle": "String Quartet No. 12 in F Major, Op. 96 (American), mvt 2 (Lento)",
+    "composer": "Antonin Dvorak",
+    "category": "Chamber",
+    "era": "Romantic"
+  },
+  {
+    "id": "dmitri-shostakovich-symphony-no-5-in-d-minor-op-47-mvt-3-largo-especially-m-90",
+    "sourceTitle": "Symphony No. 5 in D Minor, Op. 47, mvt 3 (Largo; especially m. 90)",
+    "composer": "Dmitri Shostakovich",
+    "category": "Orchestral",
+    "era": "Romantic"
+  },
+  {
+    "id": "pyotr-ilyich-tchaikovsky-romeo-and-juliet-fantasy-overture",
+    "sourceTitle": "Romeo and Juliet, Fantasy Overture",
+    "composer": "Pyotr Ilyich Tchaikovsky",
+    "category": "Orchestral",
+    "era": "Romantic"
+  },
+  {
+    "id": "pyotr-ilyich-tchaikovsky-symphony-no-5-in-e-minor-op-64-mvt-3-valse",
+    "sourceTitle": "Symphony No. 5 in E Minor, Op. 64, mvt 3 (Valse)",
+    "composer": "Pyotr Ilyich Tchaikovsky",
+    "category": "Orchestral",
+    "era": "Romantic"
+  },
+  {
+    "id": "w-a-mozart-clarinet-concerto-in-a-major-k-622-mvt-3-rondo-allegro",
+    "sourceTitle": "Clarinet Concerto in A Major, K. 622, mvt 3 (Rondo: Allegro)",
+    "composer": "W.A. Mozart",
+    "category": "Winds",
+    "era": "Classical"
+  },
+  {
+    "id": "johann-sebastian-bach-orchestral-suite-no-2-in-b-minor-bwv-1067-mvt-7-badinerie",
+    "sourceTitle": "Orchestral Suite No. 2 in B Minor, BWV 1067, mvt 7 (Badinerie)",
+    "composer": "Johann Sebastian Bach",
+    "category": "Winds",
+    "era": "Baroque"
+  },
+  {
+    "id": "w-a-mozart-symphony-no-35-in-d-major-k-385-haffner",
+    "sourceTitle": "Symphony No. 35 in D Major, K. 385 (Haffner)",
+    "composer": "W.A. Mozart",
+    "category": "Orchestral",
+    "era": "Classical"
+  },
+  {
+    "id": "w-a-mozart-piano-concerto-no-23-in-a-major-k-488",
+    "sourceTitle": "Piano Concerto No. 23 in A Major, K. 488",
+    "composer": "W.A. Mozart",
+    "category": "Piano",
+    "era": "Classical"
+  },
+  {
+    "id": "augusta-holmes-la-nuit-et-l-amour-from-ludus-pro-patria",
+    "sourceTitle": "La Nuit et l'Amour from Ludus pro patria",
+    "composer": "Augusta Holmès",
+    "category": "Orchestral",
+    "era": "Romantic"
+  },
+  {
+    "id": "johann-sebastian-bach-keyboard-concerto-no-5-in-f-minor-bwv-1056-mvt-2-largo",
+    "sourceTitle": "Keyboard Concerto No. 5 in F Minor, BWV 1056, mvt 2 (Largo)",
+    "composer": "Johann Sebastian Bach",
+    "category": "Piano",
+    "era": "Baroque"
+  },
+  {
+    "id": "camille-saint-saens-cello-concerto-no-1-in-a-minor-op-33-mvt-3-tempo-primo",
+    "sourceTitle": "Cello Concerto No. 1 in A Minor, Op. 33, mvt 3 (Tempo primo)",
+    "composer": "Camille Saint-Saëns",
+    "category": "Cello",
+    "era": "Romantic"
+  },
+  {
+    "id": "ludwig-van-beethoven-piano-concerto-no-4-in-g-major-op-58-mvt-3-rondo-vivace",
+    "sourceTitle": "Piano Concerto No. 4 in G Major, Op. 58, mvt 3 (Rondo: Vivace)",
+    "composer": "Ludwig Van Beethoven",
+    "category": "Piano",
+    "era": "Classical"
+  },
+  {
+    "id": "joseph-haydn-symphony-no-104-in-d-major-london-hob-i-104-mvt-4-spiritoso",
+    "sourceTitle": "Symphony No. 104 in D Major (London), Hob. I:104, mvt 4 (Spiritoso)",
+    "composer": "Joseph Haydn",
+    "category": "Orchestral",
+    "era": "Classical"
+  },
+  {
+    "id": "frederic-chopin-polonaise-no-4-in-c-minor-op-40-no-2",
+    "sourceTitle": "Polonaise No. 4 in C Minor, Op. 40 No. 2",
+    "composer": "Frederic Chopin",
+    "category": "Piano",
+    "era": "Romantic"
+  },
+  {
+    "id": "jean-sibelius-symphony-no-1-in-e-minor-op-39-mvt-4-finale-quasi-una-fantasia",
+    "sourceTitle": "Symphony No. 1 in E Minor, Op. 39, mvt 4 (Finale: Quasi una fantasia)",
+    "composer": "Jean Sibelius",
+    "category": "Orchestral",
+    "era": "Romantic"
+  },
+  {
+    "id": "joseph-haydn-scherzando-no-1-in-f-major-hob-ii-33",
+    "sourceTitle": "Scherzando No. 1 in F Major, Hob. II:33",
+    "composer": "Joseph Haydn",
+    "category": "Chamber",
+    "era": "Classical"
+  }
+]

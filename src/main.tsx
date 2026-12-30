@@ -1,0 +1,139 @@
+import { createRoot } from "react-dom/client"
+import { ArrowUp } from "lucide-react"
+import { useState, useRef, useEffect } from "react"
+import "@fontsource-variable/dm-sans/wght.css"
+import "@fontsource-variable/eb-garamond/wght.css"
+import "@fontsource-variable/eb-garamond/wght-italic.css"
+import "./style.css"
+import Controls from "./Controls"
+import { Section } from "./Gallery"
+import Detail from "./Detail"
+import {
+  filterWorks,
+  group,
+  searchIndex,
+  type Filters,
+  type Group,
+  type Lens,
+  type Sort,
+  type Work,
+} from "./collection"
+
+declare const __WORKS__: Work[]
+const works = __WORKS__
+const index = works.map(searchIndex)
+
+function BackToTop({ onClick }: { onClick: () => void }) {
+  const [show, setShow] = useState(false)
+  useEffect(() => {
+    const onScroll = () => setShow(window.scrollY > window.innerHeight)
+    onScroll()
+    window.addEventListener("scroll", onScroll)
+    return () => window.removeEventListener("scroll", onScroll)
+  }, [])
+  return show ? (
+    <button className="back" aria-label="Back to collection controls" onClick={onClick}>
+      <ArrowUp size={20} />
+    </button>
+  ) : null
+}
+
+function App() {
+  const [lens, setLens] = useState<Lens>("composer")
+  const [sort, setSort] = useState<Sort>("count")
+  const [filters, setFilters] = useState<Filters>({})
+  const [query, setQuery] = useState("")
+  const [expanded, setExpanded] = useState<Record<string, boolean>>({})
+  const [detail, setDetail] = useState<{ group: Group; index: number } | null>(null)
+  const main = useRef<HTMLElement>(null)
+  const matched = filterWorks(works, filters, query, index)
+  const groups = group(matched, lens, sort)
+
+  function update(filters: Filters, query: string) {
+    setFilters(filters)
+    setQuery(query)
+    setExpanded({})
+  }
+  function changeLens(next: Lens) {
+    if (next === lens) return
+    setLens(next)
+    setExpanded({})
+    setSort(next === "era" ? "chronological" : sort === "chronological" ? "count" : sort)
+  }
+  function explore(field: Lens, value: string) {
+    setDetail(null)
+    update({ [field]: value }, "")
+    requestAnimationFrame(backToControls)
+  }
+  function backToControls() {
+    main.current?.focus({ preventScroll: true })
+    main.current?.scrollIntoView()
+  }
+  return (
+    <>
+      <header>
+        <div className="wrap intro">
+          <div className="inscription">
+            <img alt="" src="./lyre.svg" />
+            Classical Collection
+          </div>
+          <h1>Nick’s Listening Room</h1>
+          <p>Some music I’ve heard and wanted to remember.</p>
+        </div>
+      </header>
+      <main ref={main} className="wrap" tabIndex={-1}>
+        <Controls
+          works={works}
+          matched={matched.length}
+          lens={lens}
+          setLens={changeLens}
+          filters={filters}
+          query={query}
+          update={update}
+          sort={sort}
+          setSort={setSort}
+          expand={(all) => setExpanded(Object.fromEntries(groups.map((g) => [g.label, all])))}
+        />
+        <div key={lens} className="sections">
+          {lens === "character" && matched.length > 0 && (
+            <p className="hint">
+              A work can appear in several groups. Each work is counted once above.
+            </p>
+          )}
+          {groups.map((group, i) => {
+            const open = Object.hasOwn(expanded, group.label)
+              ? expanded[group.label]
+              : i < 3 || groups.length <= 5 || !!query.trim() || group.works.length > 1
+            return (
+              <Section
+                key={group.label}
+                lens={lens}
+                group={group}
+                expanded={open}
+                toggle={() => setExpanded({ ...expanded, [group.label]: !open })}
+                select={(index) => setDetail({ group, index })}
+              />
+            )
+          })}
+          {!matched.length && (
+            <section className="empty">
+              <h2>No matching works</h2>
+              <button onClick={() => update({}, "")}>Clear search and filters</button>
+            </section>
+          )}
+        </div>
+        <BackToTop onClick={backToControls} />
+      </main>
+      {detail && (
+        <Detail
+          list={detail.group.works}
+          index={detail.index}
+          close={() => setDetail(null)}
+          step={(index) => setDetail({ ...detail, index })}
+          explore={explore}
+        />
+      )}
+    </>
+  )
+}
+createRoot(document.getElementById("root")!).render(<App />)

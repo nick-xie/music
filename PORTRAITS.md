@@ -1,0 +1,27 @@
+# Portrait sources
+
+Public domain works via Wikimedia Commons, cropped for the collection. Follow each file link for its attribution, date and rights information.
+
+- [Johann Sebastian Bach](https://commons.wikimedia.org/wiki/File:Johann_Sebastian_Bach.jpg)
+- [W.A. Mozart](https://commons.wikimedia.org/wiki/File:The_Mozart_Family_-_Wolfgang_Amadeus_Mozart_headshot.jpg)
+- [Ludwig Van Beethoven](https://commons.wikimedia.org/wiki/File:Joseph_Karl_Stieler%27s_Beethoven_mit_dem_Manuskript_der_Missa_solemnis.jpg)
+- [Antonin Dvorak](https://commons.wikimedia.org/wiki/File:Dvorak.jpg)
+- [Pyotr Ilyich Tchaikovsky](https://commons.wikimedia.org/wiki/File:Tchaikovsky_by_Reutlinger_%28cropped%29.jpg)
+- [Frederic Chopin](https://commons.wikimedia.org/wiki/File:Frederic_Chopin_photo.jpeg)
+- [Franz Schubert](https://commons.wikimedia.org/wiki/File:Franz_Schubert_by_Wilhelm_August_Rieder_1875.jpg)
+- [Joseph Haydn](https://commons.wikimedia.org/wiki/File:Joseph_Haydn.jpg)
+- [Camille Saint-Saëns](https://commons.wikimedia.org/wiki/File:Saint-Sa%C3%ABns-circa-1880.jpg)
+- [Edvard Grieg](https://commons.wikimedia.org/wiki/File:Edvard_Grieg_portrait_%28cropped%29.jpg)
+- [Gabriel Faure](https://commons.wikimedia.org/wiki/File:Sargent_-_Portrait_de_Gabriel_Faur%C3%A9_%281845-1924%29%2C_vers_1889%2C_E.995.6.201%2C_CMIM000032985.jpg)
+- [Sergei Rachmaninoff](https://commons.wikimedia.org/wiki/File:Sergei_Rachmaninoff%2C_pianist_%28SAYRE_1608%29_%28restored%29.jpg)
+- [Edward Elgar](https://commons.wikimedia.org/wiki/File:Edward_Elgar.jpg)
+- [Felix Mendelssohn](https://commons.wikimedia.org/wiki/File:Felix_Mendelssohn_Bartholdy_by_Eduard_Magnus_%281846%29.jpg)
+- [Jean Sibelius](https://commons.wikimedia.org/wiki/File:Jean_Sibelius_circa_1898-1900_%283x4_cropped%29.jpg)
+- [Maurice Ravel](https://commons.wikimedia.org/wiki/File:Maurice_Ravel_1925.jpg)
+- [Franz Liszt](https://commons.wikimedia.org/wiki/File:Franz_Liszt_by_Herman_Biow-_1843.png)
+- [Niccolò Paganini](https://commons.wikimedia.org/wiki/File:Paganini.jpeg)
+- [Giacomo Puccini](https://commons.wikimedia.org/wiki/File:Giacomo_Puccini_LCCN2005685154_%281%29_cropped.jpg)
+- [Max Bruch](https://commons.wikimedia.org/wiki/File:Max_bruch.jpg)
+- [Johann Strauss II](https://commons.wikimedia.org/wiki/File:Johann_Strauss_II_by_Fritz_Luckhardt_3-4_crop.jpg)
+- [Franz Lehar](https://commons.wikimedia.org/wiki/File:Bain_News_Service_-_Franz_Leh%C3%A1r.jpg)
+- [Arcangelo Corelli](https://commons.wikimedia.org/wiki/File:Arcangelo_Corelli%2C_portrait_by_Hugh_Howard_%281697%29.jpg)

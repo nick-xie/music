@@ -1,9 +1,9 @@
 import type { Work } from "../scripts/collection.ts"
 export type { Work }
 export const labels = {
-  composer: "Composer",
-  era: "Era",
   category: "Category",
+  era: "Era",
+  composer: "Composer",
   form: "Form",
   character: "Musical Character",
 }

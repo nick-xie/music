@@ -71,7 +71,7 @@ export default function Detail({ list, index, step, close, explore }: Props) {
           </button>
         </div>
         <div ref={body} className="detail-content" tabIndex={0}>
-          <div className="cover" data-category={work.category}>
+          <div className="entry-title">
             <div className="eyebrow">{work.category}</div>
             <h2 id="detail-title" aria-live="polite">
               {work.title}

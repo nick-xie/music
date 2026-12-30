@@ -1,17 +1,18 @@
 import { createRoot } from "react-dom/client"
 import { ArrowUp } from "lucide-react"
 import { useState, useRef, useEffect } from "react"
-import "@fontsource-variable/dm-sans/wght.css"
-import "@fontsource-variable/source-serif-4/wght.css"
-import "@fontsource-variable/source-serif-4/wght-italic.css"
+import "@fontsource-variable/dm-sans/standard.css"
+import "@fontsource-variable/source-serif-4/standard.css"
+import "@fontsource-variable/source-serif-4/standard-italic.css"
 import "./style.css"
-import Controls from "./Controls"
+import Controls, { GroupControls } from "./Controls"
 import { GroupIndex } from "./GroupIndex"
 import { Section } from "./Gallery"
 import Detail from "./Detail"
 import {
   filterWorks,
   group,
+  lenses,
   searchIndex,
   type Filters,
   type Group,
@@ -40,7 +41,7 @@ function BackToTop({ onClick }: { onClick: () => void }) {
 }
 
 function App() {
-  const [lens, setLens] = useState<Lens>("composer")
+  const [lens, setLens] = useState<Lens>(lenses[0])
   const [sort, setSort] = useState<Sort>("count")
   const [filters, setFilters] = useState<Filters>({})
   const [query, setQuery] = useState("")
@@ -87,12 +88,6 @@ function App() {
   }
   return (
     <>
-      <header>
-        <div className="wrap intro">
-          <h1>Nick’s Listening Room</h1>
-          <p>Some of my favourite musical works</p>
-        </div>
-      </header>
       <main ref={main} className="wrap" tabIndex={-1}>
         <Controls
           works={works}
@@ -103,46 +98,61 @@ function App() {
           filters={filters}
           query={query}
           update={update}
-          sort={sort}
-          setSort={setSort}
-          expand={(all) => setExpanded(Object.fromEntries(groups.map((g) => [g.label, all])))}
-        >
-          <GroupIndex key={lens} groups={groups} lens={lens} jump={jumpToGroup} />
-        </Controls>
-        <div key={lens} className="sections">
-          {lens === "category" && (
-            <p className="hint">
-              This is my own personal categorization of the works, I am aware some of these are a
-              bit debatable.
-            </p>
+        />
+        <div key={lens} className="collection">
+          {groups.length > 0 && (
+            <aside>
+              <GroupIndex groups={groups} lens={lens} jump={jumpToGroup} />
+              {lens === "category" && (
+                <p className="hint">
+                  This is my own personal categorization of the works, I am aware some of these are
+                  a bit debatable.
+                </p>
+              )}
+              {lens === "character" && matched.length > 0 && (
+                <p className="hint">
+                  A work can appear in several groups. Each work is counted once above.
+                </p>
+              )}
+            </aside>
           )}
-          {lens === "character" && matched.length > 0 && (
-            <p className="hint">
-              A work can appear in several groups. Each work is counted once above.
-            </p>
-          )}
-          {groups.map((group, i) => {
-            const open = Object.hasOwn(expanded, group.label)
-              ? expanded[group.label]
-              : i < 3 || groups.length <= 5 || !!query.trim() || group.works.length > 1
-            return (
-              <Section
-                key={group.label}
-                lens={lens}
-                headingId={"group-" + i}
-                group={group}
-                expanded={open}
-                toggle={() => setExpanded({ ...expanded, [group.label]: !open })}
-                select={(index) => setDetail({ group, index })}
-              />
-            )
-          })}
-          {!matched.length && (
-            <section className="empty">
-              <h2>No matching works</h2>
-              <button onClick={() => update({}, "")}>Clear search and filters</button>
-            </section>
-          )}
+          <div className="sections">
+            {groups.map((group, i) => {
+              const open = Object.hasOwn(expanded, group.label)
+                ? expanded[group.label]
+                : i < 3 || groups.length <= 5 || !!query.trim() || group.works.length > 1
+              return (
+                <Section
+                  key={group.label}
+                  lens={lens}
+                  headingId={"group-" + i}
+                  group={group}
+                  expanded={open}
+                  selectedIndex={detail?.group.label === group.label ? detail.index : undefined}
+                  actions={
+                    i === 0 && (
+                      <GroupControls
+                        lens={lens}
+                        sort={sort}
+                        setSort={setSort}
+                        expand={(all) =>
+                          setExpanded(Object.fromEntries(groups.map((g) => [g.label, all])))
+                        }
+                      />
+                    )
+                  }
+                  toggle={() => setExpanded({ ...expanded, [group.label]: !open })}
+                  select={(index) => setDetail({ group, index })}
+                />
+              )
+            })}
+            {!matched.length && (
+              <section className="empty">
+                <h2>No matching works</h2>
+                <button onClick={() => update({}, "")}>Clear search and filters</button>
+              </section>
+            )}
+          </div>
         </div>
         <BackToTop onClick={backToControls} />
       </main>

@@ -1,19 +1,13 @@
 import {
-  ArrowDownWideNarrow,
   ChevronDown,
   ChevronsDownUp,
   ChevronsUpDown,
   Dices,
-  Flower2,
-  Landmark,
-  LayoutGrid,
-  ScrollText,
   Search,
   SlidersHorizontal,
-  UserRound,
   X,
 } from "lucide-react"
-import { useState, type ReactNode } from "react"
+import { useLayoutEffect, useRef, useState } from "react"
 import {
   group,
   lenses,
@@ -24,45 +18,8 @@ import {
   type Sort,
   type Work,
 } from "./collection"
-export const icons = {
-  composer: UserRound,
-  era: Landmark,
-  category: LayoutGrid,
-  form: ScrollText,
-  character: Flower2,
-}
-
-function LensSelector({ lens, change }: { lens: Lens; change: (value: Lens) => void }) {
-  return (
-    <div role="group" aria-label="Explore by" className="lenses">
-      {lenses.map((key) => {
-        const Icon = icons[key]
-        return (
-          <button
-            key={key}
-            aria-label={labels[key]}
-            aria-pressed={lens === key}
-            onClick={() => change(key)}
-          >
-            <Icon />
-            {key === "character" ? (
-              <>
-                <span className="character-name">
-                  <span>Musical </span>Character
-                </span>
-              </>
-            ) : (
-              labels[key]
-            )}
-          </button>
-        )
-      })}
-    </div>
-  )
-}
 
 type Props = {
-  children: ReactNode
   works: Work[]
   matched: number
   onRandom: () => void
@@ -71,12 +28,9 @@ type Props = {
   filters: Filters
   query: string
   update: (filters: Filters, query: string) => void
-  sort: Sort
-  setSort: (sort: Sort) => void
-  expand: (all: boolean) => void
 }
+
 export default function Controls({
-  children,
   works,
   matched,
   onRandom,
@@ -85,17 +39,68 @@ export default function Controls({
   filters,
   query,
   update,
-  sort,
-  setSort,
-  expand,
 }: Props) {
   const [open, setOpen] = useState(false)
   const active = lenses.filter((key) => filters[key])
+  const filtering = active.length > 0 || !!query
   const change = (key: Lens, value: string) => update({ ...filters, [key]: value }, query)
+
+  const masthead = useRef<HTMLElement>(null)
+  const toolbar = useRef<HTMLDivElement>(null)
+  useLayoutEffect(() => {
+    // The tools and lenses stack on phones. Reserve their actual height for jumps and focus.
+    const bar = toolbar.current!
+    const root = document.documentElement
+    const measure = () => root.style.setProperty("--toolbar-height", bar.offsetHeight + "px")
+    const observer = new ResizeObserver(measure)
+    measure()
+    observer.observe(bar)
+    return () => {
+      observer.disconnect()
+      root.style.removeProperty("--toolbar-height")
+    }
+  }, [])
+
+  useLayoutEffect(() => {
+    // Show new results or filter fields directly below the pinned bar.
+    const bottom = masthead.current!.getBoundingClientRect().bottom
+    if (bottom < 0) window.scrollBy(0, bottom)
+  }, [lens, filters, query, open])
+
   return (
     <>
-      <div className="toolbar">
-        <LensSelector lens={lens} change={setLens} />
+      <header ref={masthead} className="masthead">
+        <div className="intro">
+          <img src="./sound.svg" width="60" height="60" alt="" />
+          <h1>Nick’s Listening Room</h1>
+          <p>Some of my favourite musical works</p>
+        </div>
+        <div className="summary">
+          <span>{count(works.length)}</span>
+          <span className="composers">
+            {count(new Set(works.map((work) => work.composer)).size, "composer")}
+          </span>
+        </div>
+      </header>
+      <div className="toolbar" ref={toolbar}>
+        <div role="group" aria-label="Explore by" className="lenses">
+          {lenses.map((key) => (
+            <button
+              key={key}
+              aria-label={labels[key]}
+              aria-pressed={lens === key}
+              onClick={() => setLens(key)}
+            >
+              {key === "character" ? (
+                <span>
+                  <span className="long-label">Musical </span>Character
+                </span>
+              ) : (
+                labels[key]
+              )}
+            </button>
+          ))}
+        </div>
         <div className="tools">
           <button
             className="random-piece"
@@ -105,13 +110,13 @@ export default function Controls({
             disabled={matched === 0}
             onClick={onRandom}
           >
-            <Dices size={19} />
+            <Dices size={21} />
             <span>Random piece</span>
           </button>
-          <label className="search">
-            <Search />
+          <div className="search">
+            <Search size={20} />
             <input
-              placeholder="Search…"
+              placeholder="Search"
               aria-label="Search collection"
               type="search"
               value={query}
@@ -119,18 +124,21 @@ export default function Controls({
             />
             {query && (
               <button aria-label="Clear search" onClick={() => update(filters, "")}>
-                <X />
+                <X size={17} />
               </button>
             )}
-          </label>
+          </div>
           <button
             className="filter-button"
+            aria-label={active.length ? "Filters (" + active.length + ")" : "Filters"}
+            title="Filters"
             aria-expanded={open}
             aria-controls="filters"
             onClick={() => setOpen(!open)}
           >
-            <SlidersHorizontal />
-            Filters{active.length > 0 && " (" + active.length + ")"}
+            <SlidersHorizontal size={20} />
+            <span>Filters</span>
+            {active.length > 0 && " (" + active.length + ")"}
           </button>
         </div>
       </div>
@@ -151,11 +159,10 @@ export default function Controls({
           </label>
         ))}
       </div>
-      {children}
-      <div className="summary">
+      {filtering && (
         <div className="results">
           <span role="status">
-            <strong>{matched}</strong> of {count(works.length)}
+            {matched} of {count(works.length)}
           </span>
           {active.map((key) => (
             <button
@@ -165,41 +172,49 @@ export default function Controls({
               aria-label={"Remove " + labels[key] + " filter: " + filters[key]}
             >
               {filters[key]}
-              <X size={13} />
+              <X size={14} />
             </button>
           ))}
-          {(active.length > 0 || query) && (
-            <button className="clear" onClick={() => update({}, "")}>
-              Clear all
-            </button>
-          )}
-        </div>
-        <div className="manage">
-          <label className="sort">
-            <ArrowDownWideNarrow />
-            {sort === "count" ? "Most works" : sort === "chronological" ? "Chronological" : "A–Z"}
-            <ChevronDown size={14} />
-            <select
-              aria-label="Sort groups"
-              value={sort}
-              onChange={(e) => setSort(e.target.value as Sort)}
-            >
-              <option value="count">Most works</option>
-              <option value="alphabetical">A–Z</option>
-              {lens === "era" && <option value="chronological">Chronological</option>}
-            </select>
-          </label>
-          <span className="divider" />
-          <button onClick={() => expand(true)}>
-            <ChevronsUpDown />
-            Expand all
-          </button>
-          <button onClick={() => expand(false)}>
-            <ChevronsDownUp />
-            Collapse all
+          <button className="clear" onClick={() => update({}, "")}>
+            Clear all
           </button>
         </div>
-      </div>
+      )}
     </>
+  )
+}
+
+type GroupProps = {
+  lens: Lens
+  sort: Sort
+  setSort: (sort: Sort) => void
+  expand: (all: boolean) => void
+}
+
+export function GroupControls({ lens, sort, setSort, expand }: GroupProps) {
+  return (
+    <div className="manage">
+      <label className="sort">
+        {sort === "count" ? "Most works" : sort === "chronological" ? "Chronological" : "A–Z"}
+        <ChevronDown size={15} />
+        <select
+          aria-label="Sort groups"
+          value={sort}
+          onChange={(e) => setSort(e.target.value as Sort)}
+        >
+          <option value="count">Most works</option>
+          <option value="alphabetical">A–Z</option>
+          {lens === "era" && <option value="chronological">Chronological</option>}
+        </select>
+      </label>
+      <button aria-label="Expand all" title="Expand all" onClick={() => expand(true)}>
+        <ChevronsUpDown size={19} />
+        <span>Expand all</span>
+      </button>
+      <button aria-label="Collapse all" title="Collapse all" onClick={() => expand(false)}>
+        <ChevronsDownUp size={19} />
+        <span>Collapse all</span>
+      </button>
+    </div>
   )
 }

@@ -2,9 +2,9 @@
 
 Some of my favourite musical works
 
-Browse a personal collection of classical music by composer, era, category, form or musical character. The same work can appear under several characters. The result count always counts distinct works. Open a card to read notes and movement choices, use the arrow keys to move through the group, or press Escape to return. Choosing metadata in the drawer starts a fresh search for that property.
+Browse a personal collection of classical music by category, era, composer, form or musical character. The collection opens in Category. The lenses and search stay visible as you scroll. The same work can appear under several characters. The result count always counts distinct works. Open a row to read notes and movement choices, use the arrow keys to move through the group, or press Escape to return. Choosing metadata in the drawer starts a fresh search for that property.
 
-**Random piece** opens a work from the current search and filters, including works in collapsed groups. Each matching work has the same chance, even under Musical Character. The copy button on each card and in the drawer copies the composer, title, catalogue number and preferred movements for pasting into a search. A feather marks a personal note.
+**Random piece** opens a work from the current search and filters, including works in collapsed groups. Each matching work has the same chance, even under Musical Character. The copy button on each row and in the drawer copies the composer, title, catalogue number and preferred movements for pasting into a search. A feather marks a personal note.
 
 ## Local development
 
@@ -53,8 +53,8 @@ Malformed CSV, blank required fields, unknown categories or eras, duplicate IDs 
 | `scripts/import.ts`, `scripts/review.ts` | CSV conversion and prepublication review. |
 | `vite.config.ts` | Injects the normalized work array at build time. Relative asset URLs support project subpaths. |
 | `src/collection.ts` | Search, filters, grouping and ordering, independent of React. |
-| `src/main.tsx`, `Controls.tsx`, `GroupIndex.tsx`, `Gallery.tsx`, `Detail.tsx` | Collection state, lenses and filters, group and card rendering, and the native modal drawer. |
-| `src/CopyPiece.tsx` | Shared clipboard button for cards and the detail drawer, with a manual copy fallback. |
+| `src/main.tsx`, `Controls.tsx`, `GroupIndex.tsx`, `Gallery.tsx`, `Detail.tsx` | Collection state, lenses and filters, group and list rendering, and the native modal drawer. |
+| `src/CopyPiece.tsx` | Shared clipboard button for rows and the detail drawer, with a manual copy fallback. |
 
 A future Galaxy view can consume the same `Work[]` as the Collection. There are no graph or similarity assumptions in the data.
 
@@ -76,7 +76,7 @@ Only `id` is required for an enrichment entry. Display titles and catalogues can
 
 ## Visual sources
 
-See [portrait sources](PORTRAITS.md) for the historical portraits. The header and card linework use CSS gradients. Source Serif 4 and DM Sans are bundled via Fontsource under the SIL Open Font License. Interface icons use Lucide.
+See [portrait sources](PORTRAITS.md) for the historical portraits. The header and favicon share the [sound mark](public/sound.svg). Source Serif 4 and DM Sans are bundled via Fontsource under the SIL Open Font License. Interface icons use Lucide.
 
 ## GitHub Pages deployment
 

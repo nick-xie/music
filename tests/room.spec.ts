@@ -3,23 +3,36 @@ import { readSource } from "../scripts/collection.ts"
 const works = readSource()
 test.beforeEach(async ({ page }) => {
   await page.goto("/")
-  await expect(page.locator(".card").first()).toBeVisible()
+  await expect(page.locator(".work").first()).toBeVisible()
+})
+
+test("The page and sticky bar share the paper color with a dark system preference", async ({
+  page,
+}) => {
+  await page.emulateMedia({ colorScheme: "dark" })
+  await page.reload()
+  const paper = "rgb(250, 249, 244)"
+  for (const surface of ["html", "body", "#root", ".toolbar"]) {
+    await expect(page.locator(surface)).toHaveCSS("background-color", paper)
+  }
+  await expect(page.locator("h1")).toHaveCSS("color", "rgb(25, 27, 23)")
 })
 
 test("Change lenses with active filters, sort, expand and reset", async ({ page }) => {
   const button = (name: string) => page.getByRole("button", { name, exact: true })
   const status = page.getByRole("status")
   const groups = page.locator(".section-title")
-  const cards = page.locator(".card")
+  const rows = page.locator(".work")
+  await button("Composer").click()
   await expect(button("Composer")).toHaveAttribute("aria-pressed", "true")
   await expect(groups.first()).toContainText("Johann Sebastian Bach")
   await button("Collapse all").click()
-  await expect(cards).toHaveCount(0)
+  await expect(rows).toHaveCount(0)
   await groups.first().click()
   const bach = works.filter((w) => w.composer === "Johann Sebastian Bach")
-  await expect(cards).toHaveCount(bach.length)
+  await expect(rows).toHaveCount(bach.length)
   await button("Expand all").click()
-  await expect(cards).toHaveCount(works.length)
+  await expect(rows).toHaveCount(works.length)
   await page.getByLabel("Sort groups").selectOption("alphabetical")
   await expect(groups.first()).toContainText("Alain Lefèvre")
   await button("Filters").click()
@@ -31,24 +44,25 @@ test("Change lenses with active filters, sort, expand and reset", async ({ page 
     await expect(status).toHaveText(n + " of " + works.length + " works")
     if (lens === "Musical Character") {
       await button("Expand all").click()
-      expect(await cards.count()).toBeGreaterThan(n)
+      expect(await rows.count()).toBeGreaterThan(n)
     }
   }
   await filter
     .getByRole("combobox", { name: "Composer", exact: true })
     .selectOption("Johann Sebastian Bach")
-  await expect(cards).toHaveCount(bach.filter((w) => w.category === "Chamber").length)
+  await expect(rows).toHaveCount(bach.filter((w) => w.category === "Chamber").length)
   await filter.getByRole("combobox", { name: "Era", exact: true }).selectOption("Romantic")
   await expect(page.getByText("No matching works")).toBeVisible()
   await button("Clear all").click()
-  await expect(status).toHaveText(works.length + " of " + works.length + " works")
+  await expect(page.locator(".summary")).toContainText(works.length + " works")
+  await expect(status).toHaveCount(0)
 })
 
 test("Notes, keyboard dismissal, metadata links and movement search", async ({ page }) => {
   const search = page.getByRole("searchbox")
   await search.fill("Praeludium Grieg")
-  const card = page.locator(".card").first()
-  await card.focus()
+  const row = page.locator(".work").first()
+  await row.focus()
   await page.keyboard.press("Enter")
   const dialog = page.getByRole("dialog")
   await expect(dialog).toContainText("Holberg Suite")
@@ -56,10 +70,10 @@ test("Notes, keyboard dismissal, metadata links and movement search", async ({ p
   await expect(dialog).toContainText("I. Praeludium")
   await page.keyboard.press("Escape")
   await expect(dialog).not.toBeVisible()
-  await expect(card).toBeFocused()
+  await expect(row).toBeFocused()
   await expect(search).toHaveValue("Praeludium Grieg")
   await search.fill("Tempo di valse")
-  await card.click()
+  await row.click()
   await expect(dialog).toContainText("II. Tempo di valse")
   await expect(dialog).toContainText("IV. Larghetto")
   await dialog.getByRole("button", { name: "Explore Form: Serenade" }).click()
@@ -70,31 +84,32 @@ test("Notes, keyboard dismissal, metadata links and movement search", async ({ p
 test("Long titles, detail navigation, scroll position and character exploration", async ({
   page,
 }) => {
-  const card = page.locator(".card").filter({ hasText: "Viola da Gamba" }).first()
-  await card.scrollIntoViewIfNeeded()
+  await page.getByRole("button", { name: "Composer", exact: true }).click()
+  const row = page.locator(".work").filter({ hasText: "Viola da Gamba" }).first()
+  await row.scrollIntoViewIfNeeded()
   const before = await page.evaluate(() => scrollY)
-  await card.click()
+  await row.click()
   const dialog = page.getByRole("dialog")
   await expect(dialog).toContainText("Harpsichord in G Major")
   await dialog.getByLabel("Next work").click()
   await expect(dialog).toContainText("BWV 1039")
   await dialog.getByLabel("Close details").click()
   expect(Math.abs((await page.evaluate(() => scrollY)) - before)).toBeLessThan(3)
-  await card.click()
+  await row.click()
   await dialog.getByRole("button", { name: "Explore Musical Character: Meditative" }).click()
   await expect(page.getByRole("button", { name: /Remove Musical Character filter/ })).toBeVisible()
 })
 test("No overflow or clipped titles", async ({ page }) => {
   await page.getByRole("button", { name: "Expand all" }).click()
   await page.evaluate(() => document.fonts.ready)
-  for (const width of [320, 375, 390, 580, 600, 768, 1001, 1100, 1366, 1920]) {
+  for (const width of [320, 375, 390, 580, 600, 741, 768, 831, 881, 1001, 1051, 1151, 1366, 1920]) {
     await page.setViewportSize({ width, height: 850 })
     expect(await page.evaluate(() => document.documentElement.scrollWidth)).toBe(width)
     expect(
       await page
-        .locator(".card")
-        .evaluateAll((cards) =>
-          cards
+        .locator(".work")
+        .evaluateAll((rows) =>
+          rows
             .filter((c) => c.scrollWidth > c.clientWidth + 1 || c.scrollHeight > c.clientHeight + 1)
             .map((c) => c.textContent),
         ),
@@ -103,6 +118,7 @@ test("No overflow or clipped titles", async ({ page }) => {
 })
 
 test("Jump links track the lens and open collapsed groups without filtering", async ({ page }) => {
+  await page.getByRole("button", { name: "Composer", exact: true }).click()
   const index = page.getByRole("navigation")
   const jump = index.locator(".destination")
   const status = page.getByRole("status")
@@ -116,10 +132,11 @@ test("Jump links track the lens and open collapsed groups without filtering", as
   const grieg = groups.filter({ hasText: "Edvard Grieg" })
   await expect(grieg).toBeFocused()
   await expect(grieg).toHaveAttribute("aria-expanded", "true")
-  await expect(page.locator(".card")).toHaveCount(
+  await expect(page.locator(".work")).toHaveCount(
     works.filter((w) => w.composer === "Edvard Grieg").length,
   )
-  await expect(status).toHaveText(works.length + " of " + works.length + " works")
+  await expect(page.locator(".summary")).toContainText(works.length + " works")
+  await expect(status).toHaveCount(0)
   await page.getByRole("button", { name: "Category", exact: true }).click()
   await expect(page.getByText(/This is my own personal categorization/)).toBeVisible()
   await expect(jump).toHaveCount(new Set(works.map((w) => w.category)).size)
@@ -133,15 +150,15 @@ test("Jump links track the lens and open collapsed groups without filtering", as
   await expect(status).toHaveText(matches.length + " of " + works.length + " works")
 })
 
-test("Copy a search from the card and drawer without copying a personal note", async ({
+test("Copy a search from the row and drawer without copying a personal note", async ({
   page,
   context,
 }) => {
   await context.grantPermissions(["clipboard-read", "clipboard-write"])
   await page.getByRole("searchbox").fill("Holberg")
-  const card = page.locator(".card-frame").first()
-  await expect(card.getByLabel("Personal note")).toBeVisible()
-  const copy = card.getByRole("button", { name: /Copy Holberg Suite/ })
+  const row = page.locator(".work-row").first()
+  await expect(row.getByLabel("Personal note")).toBeVisible()
+  const copy = row.getByRole("button", { name: /Copy Holberg Suite/ })
   await copy.click()
   await expect(copy).toHaveText("Copied")
   await expect(page.getByRole("dialog")).not.toBeVisible()
@@ -183,7 +200,7 @@ test("Random piece draws from unique filtered matches, even when groups are coll
   await search.fill("Keyboard Bach")
   await expect(page.getByRole("status")).toHaveText("2 of " + works.length + " works")
   await page.getByRole("button", { name: "Collapse all" }).click()
-  await expect(page.locator(".card")).toHaveCount(0)
+  await expect(page.locator(".work")).toHaveCount(0)
   for (const [fraction, catalogue] of [
     [0.49, "BWV 1054"],
     [0.51, "BWV 1056"],
@@ -197,7 +214,70 @@ test("Random piece draws from unique filtered matches, even when groups are coll
     await expect(random).toBeFocused()
   }
   await expect(search).toHaveValue("Keyboard Bach")
-  await expect(page.locator(".card")).toHaveCount(0)
+  await expect(page.locator(".work")).toHaveCount(0)
   await search.fill("Violin BWV 1042")
   await expect(random).toBeDisabled()
+})
+
+test("Numbered rows keep their position and follow the open piece", async ({ page }) => {
+  const firstGroup = page.locator(".works").first()
+  const first = firstGroup.locator(".work").first()
+  const current = page.locator('.work[aria-current="true"]')
+  await expect(page.getByRole("navigation")).toHaveCount(1)
+  await expect(first.locator(".number")).toHaveText("01")
+  await expect(first.locator(".byline")).toContainText("Edvard Grieg")
+  await expect(page.locator(".works").nth(1).locator(".number").first()).toHaveText("01")
+  await page.evaluate(() => document.fonts.ready)
+  const before = await first.boundingBox()
+  await first.click()
+  const dialog = page.getByRole("dialog")
+  await expect(current).toContainText("Holberg Suite")
+  await page.keyboard.press("ArrowRight")
+  await expect(current.locator(".number")).toHaveText("02")
+  await expect(dialog.locator("h2")).toHaveText(await current.locator(".work-title").innerText())
+  await expect(first.boundingBox()).resolves.toEqual(before)
+  await page.keyboard.press("Escape")
+  await expect(current).toHaveCount(0)
+  await expect(first).toBeFocused()
+})
+
+test("Category opens first and the sticky toolbar clears the index and group headings", async ({
+  page,
+}) => {
+  const toolbar = page.locator(".toolbar")
+  const lenses = toolbar.getByRole("group", { name: "Explore by" }).getByRole("button")
+  const names = ["Category", "Era", "Composer", "Form", "Musical Character"]
+  await expect(lenses).toHaveCount(names.length)
+  for (const [i, name] of names.entries()) await expect(lenses.nth(i)).toHaveAccessibleName(name)
+  await expect(lenses.first()).toHaveAttribute("aria-pressed", "true")
+  await expect(page.locator(".section-title").first()).toContainText("Orchestral")
+  const totals = page.locator(".masthead .summary")
+  await expect(totals).toBeVisible()
+  await expect(totals).toContainText(works.length + " works")
+  await expect(totals).toContainText(new Set(works.map((w) => w.composer)).size + " composers")
+  const piano = page.getByRole("button", { name: /Jump to Piano,/ })
+  await piano.click()
+  const title = page.locator(".section-title").filter({ hasText: "Piano" }).first()
+  await expect(title).toBeFocused()
+  await expect(piano).toHaveAttribute("aria-current", "location")
+  await expect(totals).not.toBeInViewport()
+  await expect(lenses.first()).toBeInViewport({ ratio: 1 })
+  await expect(toolbar.getByRole("searchbox")).toBeInViewport({ ratio: 1 })
+  const bar = (await toolbar.boundingBox())!
+  expect(bar.y).toBeCloseTo(0)
+  expect((await title.boundingBox())!.y).toBeGreaterThan(bar.height)
+  if (page.viewportSize()!.width > 880) {
+    expect((await page.locator("aside").boundingBox())!.y).toBeGreaterThan(bar.height)
+  }
+  await lenses.nth(2).click()
+  await expect(lenses.nth(2)).toHaveAttribute("aria-pressed", "true")
+  await expect(page.locator(".section-title").first()).toBeInViewport()
+  await page.evaluate(() => window.scrollBy(0, 1400))
+  await toolbar.getByRole("button", { name: "Filters", exact: true }).click()
+  await expect(page.getByRole("combobox", { name: "Composer", exact: true })).toBeInViewport()
+  await toolbar.getByRole("button", { name: "Filters", exact: true }).click()
+  await page.evaluate(() => window.scrollBy(0, 1400))
+  await toolbar.getByRole("searchbox").fill("Holberg")
+  await expect(page.getByRole("status")).toHaveText("1 of " + works.length + " works")
+  await expect(page.locator(".work").first()).toBeInViewport()
 })

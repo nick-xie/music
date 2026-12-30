@@ -1,8 +1,8 @@
-import { ChevronDown } from "lucide-react"
+import { ArrowRight, ChevronDown } from "lucide-react"
 import { useEffect, useState } from "react"
 import { count, labels, type Group, type Lens } from "./collection"
 
-const narrow = window.matchMedia("(max-width: 760px)")
+const narrow = window.matchMedia("(max-width: 880px)")
 const plurals = {
   composer: "composers",
   character: "characters",
@@ -28,6 +28,23 @@ export function GroupIndex({ groups, lens, jump }: Props) {
     return () => narrow.removeEventListener("change", onResize)
   }, [])
 
+  // Keep the index aligned with the section at the top of the reading area.
+  const [current, setCurrent] = useState(0)
+  useEffect(() => {
+    const headings = Array.from(document.querySelectorAll(".section-title"))
+    function updateCurrent() {
+      const top = parseFloat(getComputedStyle(document.documentElement).scrollPaddingTop)
+      const next = headings.findIndex((heading) => heading.getBoundingClientRect().top > top + 36)
+      setCurrent(next === -1 ? headings.length - 1 : Math.max(0, next - 1))
+    }
+    updateCurrent()
+    window.addEventListener("scroll", updateCurrent)
+    window.addEventListener("resize", updateCurrent)
+    return () => {
+      window.removeEventListener("scroll", updateCurrent)
+      window.removeEventListener("resize", updateCurrent)
+    }
+  }, [groups])
   if (groups.length < 2) return null
   const longList = lens === "composer" || (compact && (lens === "form" || lens === "character"))
   const limit = compact ? 5 : 7
@@ -40,12 +57,13 @@ export function GroupIndex({ groups, lens, jump }: Props) {
       <button
         className="destination"
         key={label}
-        data-category={lens === "category" ? label : undefined}
+        aria-current={i === current ? "location" : undefined}
         onClick={() => jump(i)}
         aria-label={`Jump to ${label}, ${count(works.length)}`}
         title={label}
       >
-        {abbreviate ? surnames[i] : label}
+        {i === current && <ArrowRight size={18} />}
+        <span className="destination-name">{abbreviate ? surnames[i] : label}</span>
         <span>{works.length}</span>
       </button>
     )

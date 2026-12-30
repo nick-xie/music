@@ -1,8 +1,7 @@
 import { ChevronDown, Feather } from "lucide-react"
-import { useId } from "react"
+import { useId, type ReactNode } from "react"
 import portraits from "../data/portraits.json"
 import { type Work, type Group, type Lens, count } from "./collection"
-import { icons } from "./Controls"
 import { CopyPiece } from "./CopyPiece"
 
 export function Portrait({ name }: { name: string }) {
@@ -19,20 +18,31 @@ export function Portrait({ name }: { name: string }) {
   )
 }
 
-function WorkCard({ work, lens, open }: { work: Work; lens: Lens; open: () => void }) {
+type RowProps = { work: Work; lens: Lens; position: number; selected: boolean; open: () => void }
+function WorkRow({ work, lens, position, selected, open }: RowProps) {
+  const byline = lens === "composer" ? work.category : work.composer
+  const extra =
+    work.catalogue || (work.form !== work.title && lens !== "form" ? work.form : undefined)
   return (
-    <div className="card-frame" data-category={work.category}>
-      <button className="card" onClick={open} aria-haspopup="dialog">
-        <span className="eyebrow">
-          {lens === "category" ? work.era : work.category}
-          {work.note && <Feather aria-label="Personal note" size={15} />}
+    <li className="work-row">
+      <button
+        className="work"
+        aria-current={selected || undefined}
+        onClick={open}
+        aria-haspopup="dialog"
+      >
+        <span className="number" aria-hidden="true">
+          {String(position).padStart(2, "0")}
         </span>
         <span className="work-title">{work.title}</span>
-        {lens !== "composer" && <span className="byline">{work.composer}</span>}
-        <span className="catalogue">{work.catalogue || work.form || work.era}</span>
+        <span className="byline">
+          {byline}
+          {extra && <span className="catalogue">{extra}</span>}
+        </span>
+        {work.note && <Feather className="annotation" aria-label="Personal note" size={18} />}
       </button>
       <CopyPiece work={work} />
-    </div>
+    </li>
   )
 }
 
@@ -41,54 +51,54 @@ type Props = {
   group: Group
   lens: Lens
   expanded: boolean
+  selectedIndex?: number
   toggle: () => void
   select: (index: number) => void
+  actions?: ReactNode
 }
-export function Section({ headingId, group, lens, expanded, toggle, select }: Props) {
+export function Section({
+  headingId,
+  group,
+  lens,
+  expanded,
+  selectedIndex,
+  toggle,
+  select,
+  actions,
+}: Props) {
   const id = useId()
-  const Icon = icons[lens]
-  const eras = [...new Set(group.works.map((work) => work.era))]
   return (
     <section className="section">
-      <h2>
-        <button
-          id={headingId}
-          className="section-title"
-          aria-expanded={expanded}
-          aria-controls={id}
-          onClick={toggle}
-        >
-          {lens === "composer" ? (
-            <Portrait name={group.label} />
-          ) : (
-            <span className="seal">
-              <Icon size={23} />
-            </span>
-          )}
-          <span>
-            {group.label}
-            <span className="group-meta">
-              {count(group.works.length)}
-              {lens === "composer" && (
-                <>
-                  {" "}
-                  <i /> {eras.join(" · ")}
-                </>
-              )}
-            </span>
-          </span>
-          <span className="rule" />
-          <span className="chevron">
-            <ChevronDown size={20} />
-          </span>
-        </button>
-      </h2>
-      <div className="grid" id={id} hidden={!expanded}>
+      <div className="section-heading">
+        <h2>
+          <button
+            id={headingId}
+            className="section-title"
+            aria-expanded={expanded}
+            aria-controls={id}
+            onClick={toggle}
+          >
+            {lens === "composer" && <Portrait name={group.label} />}
+            <span className="group-name">{group.label}</span>
+            <span className="group-meta">{count(group.works.length)}</span>
+            <ChevronDown className="chevron" size={18} />
+          </button>
+        </h2>
+        {actions}
+      </div>
+      <ol className="works" id={id} hidden={!expanded}>
         {expanded &&
           group.works.map((work, i) => (
-            <WorkCard key={work.id} work={work} lens={lens} open={() => select(i)} />
+            <WorkRow
+              key={work.id}
+              work={work}
+              lens={lens}
+              position={i + 1}
+              selected={selectedIndex === i}
+              open={() => select(i)}
+            />
           ))}
-      </div>
+      </ol>
     </section>
   )
 }

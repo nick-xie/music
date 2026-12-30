@@ -77,11 +77,8 @@ The header is a cropped detail of the [autograph of J. S. Bach’s Sonata No. 1 
 
 ## GitHub Pages deployment
 
-Publishing is manual. Pushing to `main` does not deploy the site.
+Every push to `main` starts a deployment. Review the collection and approved notes before pushing or merging changes into `main`.
 
-1. Confirm that **Settings → Pages → Source** is set to **GitHub Actions**.
-2. Review the collection and approved notes on `main`.
-3. Open [Deploy to GitHub Pages](https://github.com/nick-xie/music/actions/workflows/deploy.yml), select **Run workflow**, choose `main` and confirm.
-4. Open the completed run to find the published site URL.
+Keep **Settings → Pages → Source** set to **GitHub Actions**. Open [Deploy to GitHub Pages](https://github.com/nick-xie/music/actions/workflows/deploy.yml) to check a run and find its published URL. To redeploy without a new commit, select **Run workflow**, choose `main` and confirm.
 
 The [workflow](.github/workflows/deploy.yml) installs dependencies with Node 24, runs the data tests, builds the static site and runs the Chromium desktop and mobile tests. Only after all checks pass does it upload `dist/` and deploy it to the `github-pages` environment. Custom domains and DNS are managed separately.

@@ -75,6 +75,13 @@ Only `id` is required for an enrichment entry. Display titles and catalogues can
 
 The header is a cropped detail of the [autograph of J. S. Bach’s Sonata No. 1 in G minor, BWV 1001](https://commons.wikimedia.org/wiki/File:BWV1001-cropped.jpg), from his 1720 manuscript, in the public domain. See [portrait sources](PORTRAITS.md) for the historical portraits. Card linework is CSS. EB Garamond and DM Sans are bundled via Fontsource under the SIL Open Font License. Interface icons use Lucide.
 
-## Eventual GitHub Pages deployment
+## GitHub Pages deployment
 
-No publishing workflow or domain configuration is included. When ready, review the data on a clean checkout and confirm the build locally. In **Settings → Pages**, select **GitHub Actions**. A future manually dispatched workflow can check out the reviewed commit, set up Node 24, run `npm ci`, `npm test` and `npm run build`, upload only `dist/` with GitHub’s Pages artifact action, and deploy that artifact with the Pages deployment action. Grant the workflow contents read, Pages write and ID token write permissions. Verify the project URL before configuring any custom domain. There is no client-side router or server fallback to configure.
+Publishing is manual. Pushing to `main` does not deploy the site.
+
+1. Confirm that **Settings → Pages → Source** is set to **GitHub Actions**.
+2. Review the collection and approved notes on `main`.
+3. Open [Deploy to GitHub Pages](https://github.com/nick-xie/music/actions/workflows/deploy.yml), select **Run workflow**, choose `main` and confirm.
+4. Open the completed run to find the published site URL.
+
+The [workflow](.github/workflows/deploy.yml) installs dependencies with Node 24, runs the data tests, builds the static site and runs the Chromium desktop and mobile tests. Only after all checks pass does it upload `dist/` and deploy it to the `github-pages` environment. Custom domains and DNS are managed separately.

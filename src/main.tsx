@@ -2,10 +2,11 @@ import { createRoot } from "react-dom/client"
 import { ArrowUp } from "lucide-react"
 import { useState, useRef, useEffect } from "react"
 import "@fontsource-variable/dm-sans/wght.css"
-import "@fontsource-variable/eb-garamond/wght.css"
-import "@fontsource-variable/eb-garamond/wght-italic.css"
+import "@fontsource-variable/source-serif-4/wght.css"
+import "@fontsource-variable/source-serif-4/wght-italic.css"
 import "./style.css"
 import Controls from "./Controls"
+import { GroupIndex } from "./GroupIndex"
 import { Section } from "./Gallery"
 import Detail from "./Detail"
 import {
@@ -65,6 +66,14 @@ function App() {
     update({ [field]: value }, "")
     requestAnimationFrame(backToControls)
   }
+  function jumpToGroup(i: number) {
+    setExpanded((previous) => ({ ...previous, [groups[i].label]: true }))
+    requestAnimationFrame(() => {
+      const heading = document.getElementById("group-" + i)
+      heading?.focus({ preventScroll: true })
+      heading?.scrollIntoView({ block: "start" })
+    })
+  }
   function backToControls() {
     main.current?.focus({ preventScroll: true })
     main.current?.scrollIntoView()
@@ -73,12 +82,8 @@ function App() {
     <>
       <header>
         <div className="wrap intro">
-          <div className="inscription">
-            <img alt="" src="./lyre.svg" />
-            Classical Collection
-          </div>
           <h1>Nick’s Listening Room</h1>
-          <p>Some music I’ve heard and wanted to remember.</p>
+          <p>Some of my favourite musical works</p>
         </div>
       </header>
       <main ref={main} className="wrap" tabIndex={-1}>
@@ -93,8 +98,16 @@ function App() {
           sort={sort}
           setSort={setSort}
           expand={(all) => setExpanded(Object.fromEntries(groups.map((g) => [g.label, all])))}
-        />
+        >
+          <GroupIndex key={lens} groups={groups} lens={lens} jump={jumpToGroup} />
+        </Controls>
         <div key={lens} className="sections">
+          {lens === "category" && (
+            <p className="hint">
+              This is my own personal categorization of the works, I am aware some of these are a
+              bit debatable.
+            </p>
+          )}
           {lens === "character" && matched.length > 0 && (
             <p className="hint">
               A work can appear in several groups. Each work is counted once above.
@@ -108,6 +121,7 @@ function App() {
               <Section
                 key={group.label}
                 lens={lens}
+                headingId={"group-" + i}
                 group={group}
                 expanded={open}
                 toggle={() => setExpanded({ ...expanded, [group.label]: !open })}

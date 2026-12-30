@@ -12,7 +12,7 @@ import {
   UserRound,
   X,
 } from "lucide-react"
-import { useState } from "react"
+import { useState, type ReactNode } from "react"
 import {
   group,
   lenses,
@@ -61,6 +61,7 @@ function LensSelector({ lens, change }: { lens: Lens; change: (value: Lens) => v
 }
 
 type Props = {
+  children: ReactNode
   works: Work[]
   matched: number
   lens: Lens
@@ -73,6 +74,7 @@ type Props = {
   expand: (all: boolean) => void
 }
 export default function Controls({
+  children,
   works,
   matched,
   lens,
@@ -135,6 +137,7 @@ export default function Controls({
           </label>
         ))}
       </div>
+      {children}
       <div className="summary">
         <div className="results">
           <span role="status">

@@ -7,10 +7,9 @@
   --muted: #b6b1a8;
   --gold: #dfbd84;
   --line: #ffffff1c;
-  --serif: "EB Garamond Variable", Georgia, serif;
-  font:
-    15px/1.5 "DM Sans Variable",
-    sans-serif;
+  --sans: "DM Sans Variable", sans-serif;
+  --title: "Source Serif 4 Variable", Georgia, serif;
+  font: 15px/1.5 var(--sans);
   color: var(--paper);
   background: #111111;
   font-synthesis: none;
@@ -92,36 +91,28 @@ svg[width="24"] {
 header {
   isolation: isolate;
   position: relative;
-  background: #110f0d;
-  border-bottom: 1px solid #dcb47f35;
   overflow: hidden;
+  background:
+    radial-gradient(ellipse 44% 190% at 78% 130%, #ab644430, transparent),
+    linear-gradient(110deg, #141313 20%, #211c19 67%, #231e19 74%, #101415);
+  border-bottom: 1px solid var(--line);
 }
-header:before {
-  content: "";
-  position: absolute;
-  inset: -35% -4% -35% auto;
-  width: 67%;
-  mask-image: linear-gradient(90deg, transparent, #000 33%);
-  background: url(/bach-manuscript.webp) center 26% / cover;
-  transform: rotate(-9deg);
-  filter: grayscale(1) invert(1) contrast(190%) sepia(0.95) saturate(1.2);
-  mix-blend-mode: screen;
-  opacity: 0.39;
-  z-index: -2;
-}
-header:after {
+header::before {
   content: "";
   position: absolute;
   inset: 0;
-  background:
-    linear-gradient(90deg, #11100f 26%, #11100fee 39%, #11100f63 60%, transparent 80%),
-    linear-gradient(0deg, #100f0ee6, transparent 48%, #100f0e33);
   z-index: -1;
+  background: repeating-radial-gradient(
+    circle at 83% 185%,
+    transparent 0 9px,
+    #e8c39466 9.5px 10px,
+    transparent 10.5px 13px
+  );
+  mask-image: linear-gradient(120deg, transparent 48%, #0009 65%, #0003 78%, #0008 94%);
 }
 .intro {
-  padding: clamp(35px, 3.3vw, 54px) 0 clamp(37px, 3.6vw, 60px);
+  padding: clamp(34px, 3.1vw, 54px) 0;
 }
-.inscription,
 .eyebrow,
 h3 {
   text-transform: uppercase;
@@ -133,26 +124,14 @@ h3 {
   align-items: center;
   gap: 11px;
 }
-.inscription {
-  letter-spacing: 0.22em;
-}
-.inscription img {
-  width: 26px;
-}
-.inscription:after {
-  content: "";
-  width: 51px;
-  height: 1px;
-  background: #dfbd846e;
-}
 h1 {
-  font: 400 clamp(48px, 4.8vw, 78px)/1.06 var(--serif);
-  letter-spacing: -0.043em;
-  margin: 14px 0 8px;
+  font: 450 clamp(42px, 3.85vw, 64px)/1.12 var(--title);
+  letter-spacing: -0.032em;
+  margin-bottom: 10px;
 }
 .intro p {
-  font: italic 400 clamp(20px, 1.55vw, 25px)/1.3 var(--serif);
-  color: #d1c5b6;
+  font: italic 400 clamp(18px, 1.4vw, 22px)/1.35 var(--title);
+  color: #c3bab1;
 }
 .toolbar,
 .tools,
@@ -179,7 +158,7 @@ h1 {
   gap: clamp(18px, 2.3vw, 41px);
 }
 .lenses button {
-  height: 80px;
+  height: 72px;
   font-size: 15px;
   font-weight: 500;
   position: relative;
@@ -255,10 +234,59 @@ input::placeholder {
 option {
   background: #222;
 }
+.group-index {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  padding: 19px 0 0;
+  font-size: 13px;
+  scroll-margin-top: 18px;
+}
+.index-label {
+  margin-right: 5px;
+  color: var(--muted);
+}
+.destination,
+.index-toggle {
+  font-weight: 450;
+  border-radius: 18px;
+  min-height: 34px;
+  padding: 5px 13px;
+}
+.destination {
+  border: 1px solid var(--line);
+  background: #ffffff04;
+  color: #e2dfd9;
+}
+.destination[data-category]::before {
+  content: "";
+  height: 7px;
+  width: 7px;
+  border-radius: 50%;
+  background: var(--accent);
+}
+.destination span {
+  color: #ada9a2;
+  font-size: 12px;
+  font-variant-numeric: tabular-nums;
+}
+.destination:hover,
+.index-toggle:hover {
+  background: #dfbd8412;
+  border-color: #dfbd8466;
+}
+.index-toggle {
+  color: var(--gold);
+  gap: 5px;
+}
+.index-toggle[aria-expanded="true"] svg {
+  transform: rotate(180deg);
+}
 .summary {
   font-size: 13px;
-  min-height: 66px;
-  padding: 12px 0;
+  min-height: 55px;
+  padding: 11px 0 8px;
   color: var(--muted);
 }
 .results {
@@ -320,8 +348,9 @@ option {
   text-align: left;
   justify-content: start;
   gap: 16px;
-  font: 400 30px/1.1 var(--serif);
-  letter-spacing: -0.018em;
+  font: 450 26px/1.2 var(--title);
+  scroll-margin-top: 18px;
+  letter-spacing: -0.032em;
   overflow-wrap: anywhere;
   padding: 8px 0;
 }
@@ -361,7 +390,7 @@ option {
   place-items: center;
   border: 1px solid #daba8080;
   color: var(--gold);
-  font: 400 22px var(--serif);
+  font: 400 22px var(--sans);
 }
 .portrait img {
   width: 100%;
@@ -501,7 +530,7 @@ option {
   justify-content: space-between;
 }
 .work-title {
-  font: 450 clamp(23px, 1.74vw, 28px)/1.08 var(--serif);
+  font: 420 clamp(20px, 1.5vw, 24px)/1.17 var(--title);
   letter-spacing: -0.012em;
   margin: 14px 0 0;
   text-wrap: pretty;
@@ -525,7 +554,7 @@ option {
   padding: 64px 0;
 }
 .empty h2 {
-  font: 32px var(--serif);
+  font: 32px var(--sans);
   margin-bottom: 12px;
 }
 .empty button {
@@ -603,7 +632,7 @@ dialog::backdrop {
   min-height: 190px;
 }
 .cover h2 {
-  font: 400 41px/1.04 var(--serif);
+  font: 420 36px/1.14 var(--title);
   letter-spacing: -0.025em;
   margin: 15px 0;
   text-wrap: balance;
@@ -621,7 +650,8 @@ dialog::backdrop {
   justify-content: start;
   gap: 14px;
   text-align: left;
-  font: 25px/1.15 var(--serif);
+  font: 450 22px/1.2 var(--title);
+  letter-spacing: -0.032em;
   padding: 23px 0;
 }
 .composer svg {
@@ -636,15 +666,14 @@ h3 {
   margin-bottom: 12px;
 }
 .metadata p {
-  font: 21px/1.38 var(--serif);
+  font: 17px/1.55 var(--sans);
   white-space: pre-wrap;
 }
 .metadata p + p {
   margin-top: 5px;
 }
 .note p {
-  font-style: italic;
-  font-size: 23px;
+  font-size: 18px;
   color: #eadfce;
 }
 dl > div {
@@ -723,9 +752,6 @@ dt {
   .intro {
     padding: 34px 0;
   }
-  .inscription {
-    font-size: 10px;
-  }
   h1 {
     font-size: 5.6vw;
   }
@@ -760,7 +786,7 @@ dt {
     gap: 12px;
   }
   .section-title {
-    font-size: 26px;
+    font-size: 22px;
     gap: 12px;
   }
   .portrait,
@@ -773,6 +799,21 @@ dt {
   }
   .section:has(.grid:not([hidden])) + .section {
     margin-top: 24px;
+  }
+  .group-index {
+    padding-top: 15px;
+    gap: 6px;
+  }
+  .index-label {
+    font-size: 12px;
+    margin-right: 1px;
+  }
+  .destination,
+  .index-toggle {
+    min-height: 36px;
+    padding: 6px 11px;
+    gap: 6px;
+    font-size: 12px;
   }
   .chip {
     min-height: 38px;
@@ -797,37 +838,19 @@ dt {
   }
 }
 @media (max-width: 580px) {
-  header:before {
-    width: 100%;
-    background-position: 68% center;
-    opacity: 0.31;
-  }
-  header:after {
-    background:
-      linear-gradient(90deg, #100e0dc9, transparent),
-      linear-gradient(0deg, #100f0ef5, #100f0e73 60%, #100f0e29);
+  header::before {
+    opacity: 0.48;
+    mask-image: linear-gradient(120deg, transparent 45%, #000);
   }
   h1 {
-    font-size: clamp(32px, 10.2vw, 51px);
-    margin: 26px 0 6px;
-    letter-spacing: -0.04em;
+    font-size: clamp(26px, 8.7vw, 40px);
+    margin-bottom: 7px;
   }
   .intro {
-    padding: 23px 0;
+    padding: 26px 0;
   }
   .intro p {
-    font-size: clamp(15px, 4.35vw, 19px);
-    color: #e4dbce;
-  }
-  .inscription {
-    font-size: 9px;
-    gap: 8px;
-  }
-  .inscription img {
-    width: 21px;
-  }
-  .inscription:after {
-    width: 32px;
+    font-size: clamp(14px, 3.95vw, 17px);
   }
   .character-name span {
     display: none;
@@ -839,8 +862,12 @@ dt {
   .filter-button {
     padding: 0 12px;
   }
+  .hint {
+    font-size: 13px;
+    margin-bottom: 10px;
+  }
   .summary {
-    padding: 13px 0 0;
+    padding: 16px 0 0;
     font-size: 13px;
   }
   .results,
@@ -890,7 +917,7 @@ dt {
     border-radius: 7px;
   }
   .work-title {
-    font-size: 21px;
+    font-size: 18px;
     width: 100%;
     margin-top: 12px;
   }
@@ -914,7 +941,7 @@ dt {
     min-height: 162px;
   }
   .cover h2 {
-    font-size: 35px;
+    font-size: 31px;
   }
   .metadata {
     padding: 0 24px 40px;
@@ -942,10 +969,10 @@ dt {
     min-height: 145px;
   }
   .work-title {
-    font-size: 23px;
+    font-size: 21px;
   }
   .section-title {
-    font-size: 22px;
+    font-size: 19px;
   }
   .divider {
     display: none;
@@ -988,4 +1015,10 @@ dt {
     bottom: 12px;
     right: 12px;
   }
+}
+.more-groups {
+  display: flex;
+  flex-wrap: wrap;
+  gap: inherit;
+  flex-basis: 100%;
 }

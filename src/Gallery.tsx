@@ -33,13 +33,14 @@ function WorkCard({ work, lens, open }: { work: Work; lens: Lens; open: () => vo
 }
 
 type Props = {
+  headingId: string
   group: Group
   lens: Lens
   expanded: boolean
   toggle: () => void
   select: (index: number) => void
 }
-export function Section({ group, lens, expanded, toggle, select }: Props) {
+export function Section({ headingId, group, lens, expanded, toggle, select }: Props) {
   const id = useId()
   const Icon = icons[lens]
   const eras = [...new Set(group.works.map((work) => work.era))]
@@ -47,6 +48,7 @@ export function Section({ group, lens, expanded, toggle, select }: Props) {
     <section className="section">
       <h2>
         <button
+          id={headingId}
           className="section-title"
           aria-expanded={expanded}
           aria-controls={id}

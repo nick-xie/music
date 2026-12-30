@@ -101,3 +101,34 @@ test("No overflow or clipped titles", async ({ page }) => {
     ).toEqual([])
   }
 })
+
+test("Jump links track the lens and open collapsed groups without filtering", async ({ page }) => {
+  const index = page.getByRole("navigation")
+  const jump = index.locator(".destination")
+  const status = page.getByRole("status")
+  const groups = page.locator(".section-title")
+  const composerCount = new Set(works.map((w) => w.composer)).size
+  await expect(page.getByText("Some of my favourite musical works")).toBeVisible()
+  await index.getByRole("button", { name: `All ${composerCount} composers` }).click()
+  await expect(jump).toHaveCount(composerCount)
+  await page.getByRole("button", { name: "Collapse all" }).click()
+  await index.getByRole("button", { name: /Jump to Edvard Grieg,/ }).click()
+  const grieg = groups.filter({ hasText: "Edvard Grieg" })
+  await expect(grieg).toBeFocused()
+  await expect(grieg).toHaveAttribute("aria-expanded", "true")
+  await expect(page.locator(".card")).toHaveCount(
+    works.filter((w) => w.composer === "Edvard Grieg").length,
+  )
+  await expect(status).toHaveText(works.length + " of " + works.length + " works")
+  await page.getByRole("button", { name: "Category", exact: true }).click()
+  await expect(page.getByText(/This is my own personal categorization/)).toBeVisible()
+  await expect(jump).toHaveCount(new Set(works.map((w) => w.category)).size)
+  await page.getByRole("button", { name: "Filters", exact: true }).click()
+  await page.getByRole("combobox", { name: "Era", exact: true }).selectOption("Baroque")
+  const matches = works.filter((w) => w.era === "Baroque")
+  await expect(jump).toHaveCount(new Set(matches.map((w) => w.category)).size)
+  const piano = matches.filter((w) => w.category === "Piano").length
+  await index.getByRole("button", { name: `Jump to Piano, ${piano} works` }).click()
+  await expect(groups.filter({ hasText: "Piano" })).toBeFocused()
+  await expect(status).toHaveText(matches.length + " of " + works.length + " works")
+})

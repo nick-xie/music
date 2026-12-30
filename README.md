@@ -51,7 +51,7 @@ Malformed CSV, blank required fields, unknown categories or eras, duplicate IDs 
 | `scripts/import.ts`, `scripts/review.ts` | CSV conversion and prepublication review. |
 | `vite.config.ts` | Injects the normalized work array at build time. Relative asset URLs support project subpaths. |
 | `src/collection.ts` | Search, filters, grouping and ordering, independent of React. |
-| `src/main.tsx`, `Controls.tsx`, `Gallery.tsx`, `Detail.tsx` | Collection state, lenses and filters, group and card rendering, and the native modal drawer. |
+| `src/main.tsx`, `Controls.tsx`, `GroupIndex.tsx`, `Gallery.tsx`, `Detail.tsx` | Collection state, lenses and filters, group and card rendering, and the native modal drawer. |
 
 A future Galaxy view can consume the same `Work[]` as the Collection. There are no graph or similarity assumptions in the data.
 
@@ -73,7 +73,7 @@ Only `id` is required for an enrichment entry. Display titles and catalogues can
 
 ## Visual sources
 
-The header is a cropped detail of the [autograph of J. S. Bach’s Sonata No. 1 in G minor, BWV 1001](https://commons.wikimedia.org/wiki/File:BWV1001-cropped.jpg), from his 1720 manuscript, in the public domain. See [portrait sources](PORTRAITS.md) for the historical portraits. Card linework is CSS. EB Garamond and DM Sans are bundled via Fontsource under the SIL Open Font License. Interface icons use Lucide.
+See [portrait sources](PORTRAITS.md) for the historical portraits. The header and card linework use CSS gradients. Source Serif 4 and DM Sans are bundled via Fontsource under the SIL Open Font License. Interface icons use Lucide.
 
 ## GitHub Pages deployment
 

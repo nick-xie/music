@@ -10,6 +10,7 @@ import {
 import { useLayoutEffect, useRef, useState } from "react"
 import {
   group,
+  formGroup,
   lenses,
   labels,
   count,
@@ -152,6 +153,9 @@ export default function Controls({
               onChange={(e) => change(key, e.target.value)}
             >
               <option value="">All</option>
+              {key === "form" && filters.form && filters.form !== formGroup(filters.form) && (
+                <option>{filters.form}</option>
+              )}
               {group(works, key, key === "era" ? "chronological" : "alphabetical").map((g) => (
                 <option key={g.label}>{g.label}</option>
               ))}

@@ -2,7 +2,8 @@ import test from "node:test"
 import assert from "node:assert/strict"
 import { importSheet } from "../scripts/import.ts"
 import { loadCollection, forPublication, normalize } from "../scripts/collection.ts"
-import { group, lenses, filterWorks } from "../src/collection.ts"
+import { group, lenses, filterWorks, formGroup } from "../src/collection.ts"
+import formGroups from "../data/form-groups.json" with { type: "json" }
 
 const header = "Title,Composer,Category,Era,Comments/Notes,ID\n"
 const a = '"Title, with comma",A,Piano,Other,"Line 1\nLine 2",'
@@ -66,6 +67,31 @@ test("Every lens covers the same set and maintains source order", () => {
     if (lens !== "character") assert.equal(all.length, works.length)
   }
 })
+test("Form families preserve the original forms and support exact filters", () => {
+  const works = loadCollection()
+  const mapped = Object.values(formGroups).flat()
+  assert.equal(new Set(mapped).size, mapped.length)
+  assert.equal(formGroup("Nocturne"), "Character pieces")
+  assert.equal(formGroup("Symphonic poem"), "Symphonic poems")
+  assert.equal(formGroup("Concerto grosso"), "Concertos")
+  assert.equal(formGroup("Chaconne"), "Rondos & variations")
+  assert.equal(formGroup("Fugue"), "Fugue")
+  assert.equal(formGroup(), "Unclassified")
+  for (const [family, forms] of Object.entries(formGroups)) {
+    const members = works.filter((w) => w.form && forms.includes(w.form))
+    assert.deepEqual(filterWorks(works, { form: family }, ""), members)
+    for (const form of forms) {
+      const exact = members.filter((w) => w.form === form)
+      assert.deepEqual(filterWorks(works, { form }, ""), exact)
+      assert.deepEqual(filterWorks(works, { form }, form), exact)
+    }
+  }
+  assert.deepEqual(
+    filterWorks(works, {}, "character pieces"),
+    filterWorks(works, { form: "Character pieces" }, ""),
+  )
+})
+
 test("Search combines movements, notes, diacritics and catalogue numbers with filters", () => {
   const works = loadCollection()
   assert.equal(

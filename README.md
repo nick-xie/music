@@ -6,6 +6,8 @@ Browse a personal collection of classical music by category, era, composer, form
 
 **Random piece** opens a work from the current search and filters, including works in collapsed groups. Each matching work has the same chance, even under Musical Character. The copy button on each row and in the drawer copies the composer, title, catalogue number and preferred movements for pasting into a search. The YouTube icon beside it opens results for the same search in a new tab. A feather marks a personal note.
 
+The **Form** lens and filter group related forms for browsing. Search for a specific form such as Nocturne or a group such as Character pieces. Selecting the form in a work’s details filters to that exact form.
+
 ## Local development
 
 Use Node.js 24.2 or later and npm. From the project root run
@@ -48,6 +50,7 @@ Malformed CSV, blank required fields, unknown categories or eras, duplicate IDs 
 | `data/notes.json` | Approved verbatim personal notes, keyed by work ID. |
 | `data/enrichment.json` | Optional display title, catalogue, year, form, movements, character, interpretation and recording. |
 | `data/characters.json` | Controlled vocabulary. Character choices are editorial drafts for review. |
+| `data/form-groups.json` | Browse groups and their exact forms. Each form belongs in one group. A new form appears under its own name until grouped. |
 | `data/portraits.json` | Composer names mapped to local portrait filenames without extensions. Missing portraits use initials. |
 | `scripts/collection.ts` | Zod validation, source/enrichment join, shared Work type and publication rules. |
 | `scripts/import.ts`, `scripts/review.ts` | CSV conversion and prepublication review. |
@@ -84,4 +87,6 @@ Every push to `main` starts a deployment. Review the collection and approved not
 
 Keep **Settings → Pages → Source** set to **GitHub Actions**. Open [Deploy to GitHub Pages](https://github.com/nick-xie/music/actions/workflows/deploy.yml) to check a run and find its published URL. To redeploy without a new commit, select **Run workflow**, choose `main` and confirm.
 
-The [workflow](.github/workflows/deploy.yml) installs dependencies with Node 24, runs the data tests, builds the static site and runs the Chromium desktop and mobile tests. Only after all checks pass does it upload `dist/` and deploy it to the `github-pages` environment. Custom domains and DNS are managed separately.
+The [workflow](.github/workflows/deploy.yml) installs dependencies with Node 24, runs the data tests, builds the static site and runs the Chromium desktop and mobile tests. Only after all checks pass does it upload `dist/` and deploy it to the `github-pages` environment.
+
+Vite copies `public/CNAME` to `dist/CNAME`. For an Actions deployment, configure `music.nickxie.ca` under **Settings → Pages → Custom domain** and point the DNS CNAME for `music` to `nick-xie.github.io`. Enable HTTPS enforcement once the certificate is ready.

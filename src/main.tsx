@@ -109,6 +109,12 @@ function App() {
                   a bit debatable.
                 </p>
               )}
+              {lens === "form" && (
+                <p className="hint">
+                  Related musical forms are grouped together for easier browsing. Each work’s
+                  specific form is listed in its details.
+                </p>
+              )}
               {lens === "character" && matched.length > 0 && (
                 <p className="hint">
                   A work can appear in several groups. Each work is counted once above.

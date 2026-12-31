@@ -81,6 +81,34 @@ test("Notes, keyboard dismissal, metadata links and movement search", async ({ p
   await expect(search).toHaveValue("")
   await expect(page.getByRole("button", { name: "Remove Form filter: Serenade" })).toBeVisible()
 })
+test("Form groups support browsing, exact drawer links and switching back to a family", async ({
+  page,
+}) => {
+  await page.getByRole("button", { name: "Form", exact: true }).click()
+  await expect(page.locator(".hint")).toContainText("Related musical forms")
+  const sections = page.locator(".section-title")
+  await expect(sections).toHaveCount(15)
+  await expect(sections.filter({ hasText: "Symphonic poems" })).toHaveCount(1)
+  const search = page.getByRole("searchbox")
+  await search.fill("Chopin nocturne")
+  await expect(sections.first()).toContainText("Character pieces")
+  await page.locator(".work").filter({ hasText: "Nocturne" }).first().click()
+  await page
+    .getByRole("dialog")
+    .getByRole("button", { name: "Explore Form: Nocturne", exact: true })
+    .click()
+  await expect(search).toHaveValue("")
+  await expect(page.locator(".work")).toHaveCount(4)
+  await page.getByRole("button", { name: /Filters/ }).click()
+  const filter = page.getByRole("combobox", { name: "Form", exact: true })
+  await expect(filter).toHaveValue("Nocturne")
+  await filter.selectOption("Concertos")
+  await expect(filter.locator("option")).toHaveCount(16)
+  await expect(page.locator(".work")).toHaveCount(24)
+  await search.fill("grosso")
+  await expect(page.locator(".work")).toHaveCount(2)
+})
+
 test("Long titles, detail navigation, scroll position and character exploration", async ({
   page,
 }) => {

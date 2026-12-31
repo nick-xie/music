@@ -1,4 +1,5 @@
 import type { Work } from "../scripts/collection.ts"
+import formGroups from "../data/form-groups.json" with { type: "json" }
 export type { Work }
 export const labels = {
   category: "Category",
@@ -16,7 +17,16 @@ const eras = ["Baroque", "Classical", "Romantic", "Modern", "Other"]
 const compare = new Intl.Collator("en", { sensitivity: "base", numeric: true }).compare
 const unknown = "Unclassified"
 
+const groupByForm = new Map(
+  Object.entries(formGroups).flatMap(([name, forms]) => forms.map((form) => [form, name] as const)),
+)
+
+export function formGroup(form?: string) {
+  return form ? (groupByForm.get(form) ?? form) : unknown
+}
+
 export function properties(work: Work, lens: Lens): string[] {
+  if (lens === "form") return [formGroup(work.form)]
   const value = work[lens]
   if (Array.isArray(value)) return value.length ? value : [unknown]
   return [value || unknown]
@@ -76,10 +86,19 @@ export function filterWorks(
   index = works.map(searchIndex),
 ) {
   const terms = query.split(/\s+/).map(fold).filter(Boolean)
+  const groupQuery = fold(query)
   return works.filter(
     (work, i) =>
-      lenses.every((key) => !filters[key] || properties(work, key).includes(filters[key])) &&
-      terms.every((term) => index[i].includes(term)),
+      lenses.every((key) => {
+        const filter = filters[key]
+        // A drawer link targets the exact form. The dropdown normally lists families.
+        return (
+          !filter ||
+          (key === "form" && work.form === filter) ||
+          properties(work, key).includes(filter)
+        )
+      }) &&
+      (terms.every((term) => index[i].includes(term)) || groupQuery === fold(formGroup(work.form))),
   )
 }
 export function count(n: number, word = "work") {

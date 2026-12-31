@@ -1,0 +1,24 @@
+{
+  "Concertos": ["Concerto", "Concerto grosso"],
+  "Symphonies": ["Symphony"],
+  "Character pieces": [
+    "Character piece",
+    "Nocturne",
+    "Arabesque",
+    "Élégie",
+    "Intermezzo",
+    "Miniature",
+    "Romance"
+  ],
+  "Ballet & dances": ["Ballet", "Pavane", "Waltz", "Dance", "March", "Polonaise", "Sicilienne"],
+  "Suites & serenades": ["Serenade", "Suite", "Scherzando"],
+  "Opera & song": ["Song", "Aria", "Opera", "Barcarolle"],
+  "Sonatas": ["Sonata", "Sonatina"],
+  "Preludes & overtures": ["Prelude", "Overture", "Chorale prelude"],
+  "Rondos & variations": ["Rondo", "Variations", "Chaconne"],
+  "Ballades & rhapsodies": ["Rhapsody", "Ballade"],
+  "Trios & quartets": ["Quartet", "Trio"],
+  "Études": ["Étude"],
+  "Sacred music": ["Requiem", "Cantata"],
+  "Symphonic poems": ["Symphonic poem"]
+}
